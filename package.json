@@ -1,0 +1,22 @@
+{
+  "name": "molassi-webapp",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "data": "python -I scripts/build_data.py",
+    "encode": "node scripts/encode.mjs",
+    "paths": "python -I scripts/camera_paths.py",
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "plans": "python scripts/build_plans.py"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "ffmpeg-static": "^5.2.0",
+    "vite": "^6.0.0"
+  }
+}

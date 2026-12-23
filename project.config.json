@@ -1,0 +1,858 @@
+{
+  "name": "Molassi",
+  "title": "Molassi · Residenze in corte a Torino",
+  "description": "Scopri gli appartamenti di Molassi: esplora il complesso in 3D, filtra le disponibilità e richiedi informazioni.",
+  "eyebrow": "Borgo Dora · Torino",
+  "tagline": "Residenze contemporanee attorno a una corte verde, accanto al mulino storico.",
+  "logoLetter": "M",
+  "storageKey": "molassi",
+  "accent": "#c98a52",
+  "unreal": {
+    "projectDir": "C:/Users/User27/Documents/Unreal Projects/Molassi",
+    "map": "/Game/Main",
+    "sequenceFolder": "/Game/MolassiClips",
+    "mrqConfig": "/Game/MolassiClips/MolassiClips_PNG_1080p",
+    "rendersDir": "C:/Users/User27/Documents/Unreal Projects/Molassi/Saved/MolassiRenders",
+    "remoteControl": "http://localhost:30010",
+    "sensorWidth": 23.76,
+    "warmupFrames": 320,
+    "hideClasses": [
+      "BP_POI_C",
+      "BP_Route_C"
+    ],
+    "occlusionMpc": {
+      "path": "/Game/Contesto/Occlusione/MPC_ContextOcclusion",
+      "param": "Enabled",
+      "value": 0
+    },
+    "units": {
+      "mode": "bp_poi",
+      "class": "BP_POI_C",
+      "typeProperty": "POI_Type",
+      "typeEquals": "POI_Filter",
+      "codePath": "POI_Info_Struct.Name",
+      "geometryComponent": "POI_Geometry"
+    },
+    "places": {
+      "class": "BP_POI_C",
+      "typeProperty": "POI_Type",
+      "typeEquals": "POI",
+      "namePath": "POI_Info_Struct.Name",
+      "infoPath": "POI_Info_Struct.Information",
+      "widgetOffsetProperty": "3D_Widget_Offset",
+      "skipNames": [
+        "Corte Molassi"
+      ]
+    },
+    "occluders": {
+      "radius": 9000,
+      "minSize": 500,
+      "maxTrisPerMesh": 4000,
+      "skipPathContains": [
+        "/Engine/",
+        "/Cesium"
+      ]
+    },
+    "contextPaths": [
+      "/Game/Contesto"
+    ],
+    "hideBlockingContext": true,
+    "contextKeepLabels": [
+      "Coppi"
+    ],
+    "groundPlane": "Plane2",
+    "cesiumOutMargin": 600,
+    "renderResolution": [
+      3840,
+      2160
+    ],
+    "spatialSamples": 1,
+    "temporalSamples": 8,
+    "warmupFramesFor": {
+      "CAM_alto*": 2500,
+      "TR_*": 2500,
+      "CAM_mulino": 2500,
+      "CAM_edificio_*": 2500,
+      "CAM_pos_*": 2500
+    },
+    "cesiumRenderSSE": 8,
+    "cesiumRender": {
+      "maximum_simultaneous_tile_loads": 32,
+      "loading_descendant_limit": 40
+    }
+  },
+  "fps": 24,
+  "center": [
+    924,
+    785
+  ],
+  "views": [
+    {
+      "id": "alto",
+      "label": "Vista dall'alto",
+      "sequence": "CAM_alto_lontana",
+      "hub": true,
+      "overlay": true,
+      "focal": 20,
+      "camera": {
+        "type": "orbit",
+        "target": [
+          600,
+          700,
+          700
+        ],
+        "azimuth": [
+          53,
+          65
+        ],
+        "elevation": 35,
+        "distance": 18000,
+        "frames": 192
+      }
+    },
+    {
+      "id": "mulino",
+      "label": "Mulino",
+      "sequence": "CAM_mulino",
+      "overlay": true,
+      "focal": 20,
+      "camera": {
+        "type": "move",
+        "from": [
+          3700,
+          4500,
+          700
+        ],
+        "to": [
+          3700,
+          4500,
+          1300
+        ],
+        "target": [
+          2300,
+          1500,
+          600
+        ],
+        "targetTo": [
+          2300,
+          1500,
+          800
+        ],
+        "frames": 144
+      }
+    },
+    {
+      "id": "interni",
+      "label": "Interni",
+      "sequence": "CAM_interni",
+      "overlay": false,
+      "interior": true,
+      "focal": 16,
+      "camera": {
+        "type": "move",
+        "from": [
+          2120,
+          -187,
+          480
+        ],
+        "to": [
+          2010,
+          -187,
+          480
+        ],
+        "target": [
+          1500,
+          -187,
+          430
+        ],
+        "targetTo": [
+          1500,
+          -260,
+          430
+        ],
+        "frames": 144
+      },
+      "montage": [
+        "CAM_int_b44",
+        "CAM_int_b21",
+        "CAM_int_b21_terrazzo",
+        "CAM_int_b41"
+      ]
+    },
+    {
+      "id": "edificio_a_corte",
+      "label": "Edificio A · lato corte",
+      "sequence": "CAM_edificio_a_corte",
+      "overlay": true,
+      "focal": 12.0,
+      "group": "A",
+      "hideActors": [],
+      "camera": {
+        "type": "move",
+        "from": [
+          990,
+          3476,
+          550
+        ],
+        "to": [
+          1236,
+          3040,
+          550
+        ],
+        "target": [
+          -2188,
+          1398,
+          418
+        ],
+        "frames": 144
+      },
+      "units": [
+        "AT1",
+        "AT2",
+        "AT6",
+        "A16",
+        "A15",
+        "A14",
+        "AT3",
+        "A13",
+        "AT4"
+      ]
+    },
+    {
+      "id": "edificio_b_corte",
+      "label": "Edificio B · lato corte",
+      "sequence": "CAM_edificio_b_corte",
+      "overlay": true,
+      "focal": 23.3,
+      "group": "B",
+      "hideActors": [
+        "/Game/Main.Main:PersistentLevel.StaticMeshActor_4149"
+      ],
+      "camera": {
+        "type": "move",
+        "from": [
+          -736,
+          7296,
+          862
+        ],
+        "to": [
+          -236,
+          7294,
+          862
+        ],
+        "target": [
+          -519,
+          -705,
+          1000
+        ],
+        "frames": 144
+      },
+      "units": [
+        "B21",
+        "B22",
+        "B23",
+        "BT1",
+        "B24",
+        "BT3",
+        "BT5",
+        "BT6",
+        "B11",
+        "B12",
+        "B14",
+        "B31",
+        "B32",
+        "B33",
+        "B34",
+        "B41",
+        "B42",
+        "B43",
+        "B44",
+        "B52",
+        "B53",
+        "B54",
+        "B51"
+      ]
+    },
+    {
+      "id": "edificio_b_strada",
+      "label": "Edificio B · lato strada",
+      "sequence": "CAM_edificio_b_strada",
+      "overlay": true,
+      "focal": 13.0,
+      "group": "B",
+      "hideActors": [
+        "/Game/Main.Main:PersistentLevel.StaticMeshActor_4060",
+        "/Game/Main.Main:PersistentLevel.StaticMeshActor_4153"
+      ],
+      "camera": {
+        "type": "move",
+        "from": [
+          -3366,
+          -3481,
+          862
+        ],
+        "to": [
+          -3583,
+          -3030,
+          862
+        ],
+        "target": [
+          581,
+          -1306,
+          999
+        ],
+        "frames": 144
+      },
+      "units": [
+        "B21",
+        "B22",
+        "B23",
+        "BT2",
+        "B24",
+        "BT3",
+        "BT4",
+        "BT5",
+        "B12",
+        "B14",
+        "B32",
+        "B33",
+        "B34",
+        "B41",
+        "B42",
+        "B43",
+        "B44",
+        "B52",
+        "B53",
+        "B54"
+      ]
+    },
+    {
+      "id": "edificio_c_corte",
+      "label": "Edificio C · lato corte",
+      "sequence": "CAM_edificio_c_corte",
+      "overlay": true,
+      "focal": 16.1,
+      "group": "C",
+      "hideActors": [],
+      "camera": {
+        "type": "move",
+        "from": [
+          722,
+          3752,
+          862
+        ],
+        "to": [
+          1218,
+          3816,
+          862
+        ],
+        "target": [
+          1552,
+          -678,
+          903
+        ],
+        "frames": 144
+      },
+      "units": [
+        "CT3",
+        "CT4",
+        "CT2",
+        "C22",
+        "C12",
+        "C13",
+        "C11",
+        "C21",
+        "C23",
+        "C32",
+        "C31",
+        "C41",
+        "C43"
+      ]
+    },
+    {
+      "id": "edificio_c_strada",
+      "label": "Edificio C · lato via Priocca",
+      "sequence": "CAM_edificio_c_strada",
+      "overlay": true,
+      "focal": 20.0,
+      "group": "C",
+      "hideActors": [
+        "/Game/Main.Main:PersistentLevel.StaticMeshActor_4064"
+      ],
+      "camera": {
+        "type": "move",
+        "from": [
+          4912,
+          -5061,
+          1119
+        ],
+        "to": [
+          4602,
+          -5314,
+          1119
+        ],
+        "target": [
+          2231,
+          -2092,
+          920
+        ],
+        "frames": 144
+      },
+      "units": [
+        "CT3",
+        "CT4",
+        "CT5",
+        "CT6",
+        "C22",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C23",
+        "C24",
+        "C25",
+        "C32",
+        "C34",
+        "C33",
+        "C41",
+        "C42",
+        "C43"
+      ],
+      "source": "CameraScalaC"
+    },
+    {
+      "id": "pos_balon",
+      "label": "Balon e Borgo Dora",
+      "sequence": "CAM_pos_balon",
+      "overlay": false,
+      "menu": false,
+      "location": true,
+      "places": [
+        "Carrefour Express",
+        "Parcheggio",
+        "Balon",
+        "Scuola Holden",
+        "Borgo Dora"
+      ],
+      "focal": 20,
+      "camera": {
+        "type": "orbit",
+        "target": [
+          6581,
+          -10632,
+          0
+        ],
+        "azimuth": [
+          116,
+          120
+        ],
+        "elevation": 40,
+        "distance": 81768,
+        "frames": 192
+      }
+    },
+    {
+      "id": "pos_dora",
+      "label": "Dora e Nuvola Lavazza",
+      "sequence": "CAM_pos_dora",
+      "overlay": false,
+      "menu": false,
+      "location": true,
+      "places": [
+        "Dora Savona",
+        "IAAD",
+        "Nuvola Lavazza",
+        "XI Febbraio"
+      ],
+      "focal": 20,
+      "camera": {
+        "type": "orbit",
+        "target": [
+          16915,
+          11658,
+          0
+        ],
+        "azimuth": [
+          212,
+          216
+        ],
+        "elevation": 40,
+        "distance": 83376,
+        "frames": 192
+      }
+    },
+    {
+      "id": "pos_scuole",
+      "label": "Scuole e Giardini Reali",
+      "sequence": "CAM_pos_scuole",
+      "overlay": false,
+      "menu": false,
+      "location": true,
+      "places": [
+        "Corso XI Febbraio",
+        "Istituto Superiore",
+        "Scuola Primaria",
+        "Giardini Reali"
+      ],
+      "focal": 20,
+      "camera": {
+        "type": "orbit",
+        "target": [
+          -8894,
+          16817,
+          0
+        ],
+        "azimuth": [
+          299,
+          303
+        ],
+        "elevation": 40,
+        "distance": 100372,
+        "frames": 192
+      }
+    },
+    {
+      "id": "pos_centro",
+      "label": "Centro storico",
+      "sequence": "CAM_pos_centro",
+      "overlay": false,
+      "menu": false,
+      "location": true,
+      "places": [
+        "Fiochetto",
+        "XI Febbraio",
+        "Corso Regina",
+        "Scuola Materna",
+        "Palazzo Reale",
+        "Piazza Castello",
+        "Combo",
+        "Porta Palatina",
+        "Mercato di Porta Palazzo"
+      ],
+      "focal": 20,
+      "camera": {
+        "type": "orbit",
+        "target": [
+          -17202,
+          3550,
+          0
+        ],
+        "azimuth": [
+          349,
+          353
+        ],
+        "elevation": 40,
+        "distance": 121640,
+        "frames": 192
+      }
+    }
+  ],
+  "transitions": [
+    {
+      "from": "alto",
+      "to": "mulino",
+      "sequence": "TR_alto_to_mulino",
+      "frames": 120
+    },
+    {
+      "from": "alto",
+      "to": "edificio_a_corte",
+      "sequence": "TR_alto_to_edificio_a_corte",
+      "frames": 120
+    },
+    {
+      "from": "alto",
+      "to": "edificio_b_corte",
+      "sequence": "TR_alto_to_edificio_b_corte",
+      "frames": 120
+    },
+    {
+      "from": "alto",
+      "to": "edificio_b_strada",
+      "sequence": "TR_alto_to_edificio_b_strada",
+      "frames": 120
+    },
+    {
+      "from": "edificio_b_corte",
+      "to": "edificio_b_strada",
+      "sequence": "TR_edificio_b_corte_to_edificio_b_strada",
+      "frames": 120,
+      "lift": 3750
+    },
+    {
+      "from": "alto",
+      "to": "edificio_c_corte",
+      "sequence": "TR_alto_to_edificio_c_corte",
+      "frames": 120
+    },
+    {
+      "from": "alto",
+      "to": "edificio_c_strada",
+      "sequence": "TR_alto_to_edificio_c_strada",
+      "frames": 120
+    },
+    {
+      "from": "edificio_c_corte",
+      "to": "edificio_c_strada",
+      "sequence": "TR_edificio_c_corte_to_edificio_c_strada",
+      "frames": 120,
+      "lift": 2850
+    },
+    {
+      "from": "alto",
+      "to": "pos_balon",
+      "sequence": "TR_alto_to_pos_balon",
+      "frames": 144
+    },
+    {
+      "from": "pos_balon",
+      "to": "pos_dora",
+      "sequence": "TR_pos_balon_to_pos_dora",
+      "frames": 144
+    },
+    {
+      "from": "pos_dora",
+      "to": "pos_scuole",
+      "sequence": "TR_pos_dora_to_pos_scuole",
+      "frames": 144
+    },
+    {
+      "from": "pos_scuole",
+      "to": "pos_centro",
+      "sequence": "TR_pos_scuole_to_pos_centro",
+      "frames": 144
+    },
+    {
+      "from": "pos_centro",
+      "to": "pos_balon",
+      "sequence": "TR_pos_centro_to_pos_balon",
+      "frames": 144
+    }
+  ],
+  "pages": {
+    "apartments": {
+      "label": "Appartamenti",
+      "title": "Scegli il tuo appartamento"
+    },
+    "services": {
+      "label": "Corte e servizi",
+      "view": "corte",
+      "items": [
+        {
+          "view": "mulino",
+          "title": "Il mulino",
+          "text": "L'edificio storico in mattoni recuperato come spazio comune del complesso."
+        },
+        {
+          "view": "interni",
+          "title": "Gli interni",
+          "text": "Ambienti luminosi con finiture di qualità: scopri un appartamento tipo."
+        }
+      ]
+    },
+    "location": {
+      "label": "Posizione",
+      "view": "pos_balon"
+    }
+  },
+  "apartments": {
+    "csv": "raw/appartamenti.csv",
+    "liveSheet": {
+      "id": "1fCZ42ehe6X0P_ca5wrTIKVnG1oNXn3eDhZdl-D-tqUg",
+      "gid": "",
+      "intervalSec": 20
+    },
+    "skipRows": 1,
+    "columns": {
+      "code": 0,
+      "surface": 1,
+      "price": 2,
+      "bedrooms": 3,
+      "bathrooms": 4,
+      "status": 5
+    },
+    "priceMultiplier": 1000,
+    "codePattern": "^(?P<building>[A-Z])(?P<floor>[T0-9])(?P<number>\\d+)$",
+    "groundFloor": "T",
+    "statusMap": {
+      "Available": "Available",
+      "Reserved": "Reserved",
+      "Sold": "Sold"
+    },
+    "buildingLabel": "Edificio",
+    "buildingOrder": [
+      "A",
+      "B",
+      "C"
+    ],
+    "detailViews": [
+      "mulino",
+      "alto",
+      "edificio_a_corte",
+      "edificio_b_corte",
+      "edificio_b_strada",
+      "edificio_c_corte",
+      "edificio_c_strada"
+    ]
+  },
+  "placeCategories": {
+    "Transportation": "Trasporti",
+    "Education": "Istruzione",
+    "Dining": "Ristorazione",
+    "Shopping": "Negozi",
+    "Entertainment": "Cultura e tempo libero",
+    "Amenities": "Servizi",
+    "Surroundings": "Strade"
+  },
+  "shots": [
+    {
+      "id": "int_b44",
+      "sequence": "CAM_int_b44",
+      "focal": 11.9,
+      "camera": {
+        "type": "move",
+        "from": [
+          507,
+          -616,
+          1549
+        ],
+        "to": [
+          547,
+          -572,
+          1548
+        ],
+        "target": [
+          1179,
+          125,
+          1531
+        ],
+        "targetTo": [
+          1219,
+          169,
+          1529
+        ],
+        "frames": 144
+      },
+      "code": "B44"
+    },
+    {
+      "id": "int_b21",
+      "sequence": "CAM_int_b21",
+      "focal": 11.9,
+      "camera": {
+        "type": "move",
+        "from": [
+          -1411,
+          -460,
+          811
+        ],
+        "to": [
+          -1366,
+          -420,
+          809
+        ],
+        "target": [
+          -661,
+          201,
+          775
+        ],
+        "targetTo": [
+          -616,
+          240,
+          773
+        ],
+        "frames": 144
+      },
+      "code": "B21"
+    },
+    {
+      "id": "int_b21_terrazzo",
+      "sequence": "CAM_int_b21_terrazzo",
+      "focal": 12.0,
+      "camera": {
+        "type": "move",
+        "from": [
+          -1597,
+          -181,
+          872
+        ],
+        "to": [
+          -1635,
+          -227,
+          871
+        ],
+        "target": [
+          -2231,
+          -953,
+          841
+        ],
+        "targetTo": [
+          -2269,
+          -999,
+          839
+        ],
+        "frames": 144
+      },
+      "code": "B21"
+    },
+    {
+      "id": "int_b41",
+      "sequence": "CAM_int_b41",
+      "focal": 11.9,
+      "camera": {
+        "type": "move",
+        "from": [
+          -794,
+          -445,
+          1559
+        ],
+        "to": [
+          -836,
+          -403,
+          1553
+        ],
+        "target": [
+          -1495,
+          261,
+          1460
+        ],
+        "targetTo": [
+          -1538,
+          304,
+          1454
+        ],
+        "frames": 144
+      },
+      "code": "B41"
+    }
+  ],
+  "video": {
+    "desktop": [
+      2560,
+      1440
+    ],
+    "mobile": [
+      960,
+      540
+    ],
+    "crf": 19,
+    "crfMobile": 24
+  },
+  "centerLabel": [
+    601,
+    786,
+    2600
+  ],
+  "groundZ": -476,
+  "plans": {
+    "source": "Piante PDF/PLANIMETRIE_3D",
+    "maxSide": 2400,
+    "quality": 82,
+    "sheetColumn": "Pianta"
+  },
+  "north": [
+    0.9336,
+    -0.3584
+  ],
+  "_north_note": "Unreal world direction of geographic north, from the CesiumGeoreference (yaw 69): north 100 m = (+10376, -3983) cm"
+}

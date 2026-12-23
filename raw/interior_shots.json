@@ -1,0 +1,130 @@
+[
+ {
+  "id": "int_b21",
+  "code": "B21",
+  "mode": "user",
+  "source": "B21",
+  "sequence": "CAM_int_b21",
+  "focal": 11.9,
+  "camera": {
+   "type": "move",
+   "from": [
+    -1411,
+    -460,
+    811
+   ],
+   "to": [
+    -1366,
+    -420,
+    809
+   ],
+   "target": [
+    -661,
+    201,
+    775
+   ],
+   "targetTo": [
+    -616,
+    240,
+    773
+   ],
+   "frames": 144
+  }
+ },
+ {
+  "id": "int_b21_terrazzo",
+  "code": "B21",
+  "mode": "user",
+  "source": "B21_terrazzo",
+  "sequence": "CAM_int_b21_terrazzo",
+  "focal": 12.0,
+  "camera": {
+   "type": "move",
+   "from": [
+    -1597,
+    -181,
+    872
+   ],
+   "to": [
+    -1635,
+    -227,
+    871
+   ],
+   "target": [
+    -2231,
+    -953,
+    841
+   ],
+   "targetTo": [
+    -2269,
+    -999,
+    839
+   ],
+   "frames": 144
+  }
+ },
+ {
+  "id": "int_b44",
+  "code": "B44",
+  "mode": "user",
+  "source": "B44",
+  "sequence": "CAM_int_b44",
+  "focal": 11.9,
+  "camera": {
+   "type": "move",
+   "from": [
+    507,
+    -616,
+    1549
+   ],
+   "to": [
+    547,
+    -572,
+    1548
+   ],
+   "target": [
+    1179,
+    125,
+    1531
+   ],
+   "targetTo": [
+    1219,
+    169,
+    1529
+   ],
+   "frames": 144
+  }
+ },
+ {
+  "id": "int_b41",
+  "code": "B41",
+  "mode": "user",
+  "source": "B41",
+  "sequence": "CAM_int_b41",
+  "focal": 11.9,
+  "camera": {
+   "type": "move",
+   "from": [
+    -794,
+    -445,
+    1559
+   ],
+   "to": [
+    -836,
+    -403,
+    1553
+   ],
+   "target": [
+    -1495,
+    261,
+    1460
+   ],
+   "targetTo": [
+    -1538,
+    304,
+    1454
+   ],
+   "frames": 144
+  }
+ }
+]

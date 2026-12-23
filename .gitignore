@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dist_artifact/
+# heavy 2560x1440 masters (scripts/encode_web.mjs makes the web copies in public/media)
+media_master/
+# source documents and Unreal intermediates (too big for GitHub; the site uses public/plans and public/media)
+Piante PDF/
+raw/clips/
+raw/preview/
+raw/_scene_actors.json
+_backup_*/
+enc_err.txt
+enc_log.txt
+raw/npm-install.log

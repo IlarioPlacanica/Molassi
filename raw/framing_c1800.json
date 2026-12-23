@@ -1,0 +1,370 @@
+{
+ "A": {
+  "views": [
+   {
+    "view": {
+     "id": "edificio_a_corte",
+     "label": "Edificio A · lato corte",
+     "sequence": "CAM_edificio_a_corte",
+     "overlay": true,
+     "focal": 12.0,
+     "group": "A",
+     "hideActors": [],
+     "camera": {
+      "type": "move",
+      "from": [
+       990,
+       3476,
+       550
+      ],
+      "to": [
+       1236,
+       3040,
+       550
+      ],
+      "target": [
+       -2188,
+       1398,
+       418
+      ],
+      "frames": 144
+     }
+    },
+    "transition": {
+     "from": "alto",
+     "to": "edificio_a_corte",
+     "sequence": "TR_alto_to_edificio_a_corte",
+     "frames": 120
+    },
+    "visible": [
+     "AT1",
+     "AT2",
+     "AT6",
+     "A16",
+     "A15",
+     "A14",
+     "AT3",
+     "A13",
+     "AT4"
+    ],
+    "azimuth": 41,
+    "elevation": 3,
+    "distance_m": 38,
+    "height_m": 5.9,
+    "method": "ue_trace"
+   },
+   {
+    "view": {
+     "id": "edificio_a_strada",
+     "label": "Edificio A · lato strada",
+     "sequence": "CAM_edificio_a_strada",
+     "overlay": true,
+     "focal": 18.3,
+     "group": "A",
+     "hideActors": [
+      "/Game/Main.Main:PersistentLevel.StaticMeshActor_4153"
+     ],
+     "camera": {
+      "type": "move",
+      "from": [
+       -7335,
+       -4275,
+       759
+      ],
+      "to": [
+       -7609,
+       -3857,
+       759
+      ],
+      "target": [
+       -1204,
+       54,
+       331
+      ],
+      "frames": 144
+     }
+    },
+    "transition": {
+     "from": "alto",
+     "to": "edificio_a_strada",
+     "sequence": "TR_alto_to_edificio_a_strada",
+     "frames": 120
+    },
+    "visible": [
+     "AT1",
+     "AT2",
+     "AT6",
+     "A16",
+     "A15",
+     "A14",
+     "AT3",
+     "A13",
+     "AT7",
+     "A11",
+     "AT4",
+     "A12"
+    ],
+    "azimuth": 220.0,
+    "elevation": 3,
+    "distance_m": 75.0,
+    "height_m": 8.0,
+    "method": "ue_trace"
+   }
+  ],
+  "missing": []
+ },
+ "B": {
+  "views": [
+   {
+    "view": {
+     "id": "edificio_b_corte",
+     "label": "Edificio B · lato corte",
+     "sequence": "CAM_edificio_b_corte",
+     "overlay": true,
+     "focal": 23.3,
+     "group": "B",
+     "hideActors": [
+      "/Game/Main.Main:PersistentLevel.StaticMeshActor_4149"
+     ],
+     "camera": {
+      "type": "move",
+      "from": [
+       -736,
+       7296,
+       862
+      ],
+      "to": [
+       -236,
+       7294,
+       862
+      ],
+      "target": [
+       -519,
+       -705,
+       1000
+      ],
+      "frames": 144
+     }
+    },
+    "transition": {
+     "from": "alto",
+     "to": "edificio_b_corte",
+     "sequence": "TR_alto_to_edificio_b_corte",
+     "frames": 120
+    },
+    "visible": [
+     "B21",
+     "B22",
+     "B23",
+     "BT1",
+     "B24",
+     "BT3",
+     "BT5",
+     "BT6",
+     "B11",
+     "B12",
+     "B14",
+     "B31",
+     "B32",
+     "B33",
+     "B34",
+     "B41",
+     "B42",
+     "B43",
+     "B44",
+     "B52",
+     "B53",
+     "B54",
+     "B51"
+    ],
+    "azimuth": 95.0,
+    "elevation": -1,
+    "distance_m": 80.0,
+    "height_m": 8.0,
+    "method": "ue_trace"
+   },
+   {
+    "view": {
+     "id": "edificio_b_strada",
+     "label": "Edificio B · lato strada",
+     "sequence": "CAM_edificio_b_strada",
+     "overlay": true,
+     "focal": 13.0,
+     "group": "B",
+     "hideActors": [
+      "/Game/Main.Main:PersistentLevel.StaticMeshActor_4060",
+      "/Game/Main.Main:PersistentLevel.StaticMeshActor_4153"
+     ],
+     "camera": {
+      "type": "move",
+      "from": [
+       -3366,
+       -3481,
+       862
+      ],
+      "to": [
+       -3583,
+       -3030,
+       862
+      ],
+      "target": [
+       581,
+       -1306,
+       999
+      ],
+      "frames": 144
+     }
+    },
+    "transition": {
+     "from": "alto",
+     "to": "edificio_b_strada",
+     "sequence": "TR_alto_to_edificio_b_strada",
+     "frames": 120
+    },
+    "visible": [
+     "B21",
+     "B22",
+     "B23",
+     "BT2",
+     "B24",
+     "BT3",
+     "BT4",
+     "BT5",
+     "B12",
+     "B14",
+     "B32",
+     "B33",
+     "B34",
+     "B41",
+     "B42",
+     "B43",
+     "B44",
+     "B52",
+     "B53",
+     "B54"
+    ],
+    "azimuth": 215.0,
+    "elevation": -2,
+    "distance_m": 45.0,
+    "height_m": 8.0,
+    "method": "ue_trace"
+   }
+  ],
+  "missing": []
+ },
+ "C": {
+  "views": [
+   {
+    "view": {
+     "id": "edificio_c_corte",
+     "label": "Edificio C · lato corte",
+     "sequence": "CAM_edificio_c_corte",
+     "overlay": true,
+     "focal": 16.1,
+     "group": "C",
+     "hideActors": [],
+     "camera": {
+      "type": "move",
+      "from": [
+       722,
+       3752,
+       862
+      ],
+      "to": [
+       1218,
+       3816,
+       862
+      ],
+      "target": [
+       1552,
+       -678,
+       903
+      ],
+      "frames": 144
+     }
+    },
+    "transition": {
+     "from": "alto",
+     "to": "edificio_c_corte",
+     "sequence": "TR_alto_to_edificio_c_corte",
+     "frames": 120
+    },
+    "visible": [
+     "CT3",
+     "CT4",
+     "CT2",
+     "C22",
+     "C12",
+     "C13",
+     "C11",
+     "C21",
+     "C23",
+     "C32",
+     "C31",
+     "C41",
+     "C43"
+    ],
+    "azimuth": 105.0,
+    "elevation": -1,
+    "distance_m": 45.0,
+    "height_m": 8.0,
+    "method": "ue_trace"
+   },
+   {
+    "view": {
+     "id": "edificio_c_strada",
+     "label": "Edificio C · lato strada",
+     "sequence": "CAM_edificio_c_strada",
+     "overlay": true,
+     "focal": 14.7,
+     "group": "C",
+     "hideActors": [],
+     "camera": {
+      "type": "move",
+      "from": [
+       5164,
+       -3242,
+       462
+      ],
+      "to": [
+       4763,
+       -3540,
+       462
+      ],
+      "target": [
+       2575,
+       -182,
+       899
+      ],
+      "frames": 144
+     }
+    },
+    "transition": {
+     "from": "alto",
+     "to": "edificio_c_strada",
+     "sequence": "TR_alto_to_edificio_c_strada",
+     "frames": 120
+    },
+    "visible": [
+     "CT5",
+     "CT6",
+     "C14",
+     "C15",
+     "C24",
+     "C25",
+     "C34",
+     "C42",
+     "C43"
+    ],
+    "azimuth": 315.0,
+    "elevation": -6,
+    "distance_m": 40.0,
+    "height_m": 4.0,
+    "method": "ue_trace"
+   }
+  ],
+  "missing": [
+   "CT3"
+  ]
+ }
+}

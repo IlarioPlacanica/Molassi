@@ -1,0 +1,342 @@
+{
+ "A": {
+  "views": [
+   {
+    "view": {
+     "id": "edificio_a_strada",
+     "label": "Edificio A · lato strada",
+     "sequence": "CAM_edificio_a_strada",
+     "overlay": true,
+     "focal": 14,
+     "group": "A",
+     "camera": {
+      "type": "move",
+      "from": [
+       -3801,
+       -3904,
+       1695
+      ],
+      "to": [
+       -3133,
+       -4147,
+       1695
+      ],
+      "target": [
+       -885,
+       449,
+       329
+      ],
+      "frames": 144
+     }
+    },
+    "transition": {
+     "from": "alto",
+     "to": "edificio_a_strada",
+     "sequence": "TR_alto_to_edificio_a_strada",
+     "frames": 120
+    },
+    "visible": [
+     "AT1",
+     "AT2",
+     "AT3",
+     "AT4",
+     "AT6",
+     "AT7",
+     "A11",
+     "A12",
+     "A13",
+     "A14",
+     "A15",
+     "A16"
+    ],
+    "azimuth": 250,
+    "elevation": 15,
+    "distance_m": 53
+   },
+   {
+    "view": {
+     "id": "edificio_a_corte",
+     "label": "Edificio A · lato corte",
+     "sequence": "CAM_edificio_a_corte",
+     "overlay": true,
+     "focal": 14,
+     "group": "A",
+     "camera": {
+      "type": "move",
+      "from": [
+       -6854,
+       4213,
+       1986
+      ],
+      "to": [
+       -7285,
+       3466,
+       1986
+      ],
+      "target": [
+       -2270,
+       -186,
+       329
+      ],
+      "frames": 144
+     }
+    },
+    "transition": {
+     "from": "alto",
+     "to": "edificio_a_corte",
+     "sequence": "TR_alto_to_edificio_a_corte",
+     "frames": 120
+    },
+    "visible": [
+     "AT1",
+     "AT2",
+     "AT3",
+     "AT4",
+     "AT6",
+     "AT7",
+     "A11",
+     "A13",
+     "A14",
+     "A15",
+     "A16"
+    ],
+    "azimuth": 150,
+    "elevation": 15,
+    "distance_m": 64
+   }
+  ],
+  "missing": []
+ },
+ "B": {
+  "views": [
+   {
+    "view": {
+     "id": "edificio_b_strada",
+     "label": "Edificio B · lato strada",
+     "sequence": "CAM_edificio_b_strada",
+     "overlay": true,
+     "focal": 14,
+     "group": "B",
+     "camera": {
+      "type": "move",
+      "from": [
+       -115,
+       -5344,
+       3703
+      ],
+      "to": [
+       538,
+       -5344,
+       3703
+      ],
+      "target": [
+       1129,
+       -674,
+       1000
+      ],
+      "frames": 144
+     }
+    },
+    "transition": {
+     "from": "alto",
+     "to": "edificio_b_strada",
+     "sequence": "TR_alto_to_edificio_b_strada",
+     "frames": 120
+    },
+    "visible": [
+     "BT2",
+     "BT3",
+     "BT4",
+     "BT5",
+     "B12",
+     "B14",
+     "B21",
+     "B22",
+     "B23",
+     "B24",
+     "B32",
+     "B33",
+     "B34",
+     "B41",
+     "B42",
+     "B43",
+     "B44",
+     "B52",
+     "B53",
+     "B54"
+    ],
+    "azimuth": 270,
+    "elevation": 30,
+    "distance_m": 54
+   },
+   {
+    "view": {
+     "id": "edificio_b_corte",
+     "label": "Edificio B · lato corte",
+     "sequence": "CAM_edificio_b_corte",
+     "overlay": true,
+     "focal": 14,
+     "group": "B",
+     "camera": {
+      "type": "move",
+      "from": [
+       -235,
+       3574,
+       3466
+      ],
+      "to": [
+       -822,
+       3470,
+       3466
+      ],
+      "target": [
+       -613,
+       -819,
+       1000
+      ],
+      "frames": 144
+     }
+    },
+    "transition": {
+     "from": "alto",
+     "to": "edificio_b_corte",
+     "sequence": "TR_alto_to_edificio_b_corte",
+     "frames": 120
+    },
+    "visible": [
+     "BT1",
+     "BT6",
+     "B11",
+     "B14",
+     "B21",
+     "B24",
+     "B31",
+     "B32",
+     "B34",
+     "B41",
+     "B43",
+     "B44",
+     "B51",
+     "B52"
+    ],
+    "azimuth": 100,
+    "elevation": 30,
+    "distance_m": 49
+   }
+  ],
+  "missing": []
+ },
+ "C": {
+  "views": [
+   {
+    "view": {
+     "id": "edificio_c_strada",
+     "label": "Edificio C · lato strada",
+     "sequence": "CAM_edificio_c_strada",
+     "overlay": true,
+     "focal": 14,
+     "group": "C",
+     "camera": {
+      "type": "move",
+      "from": [
+       6236,
+       -3329,
+       4367
+      ],
+      "to": [
+       6581,
+       -2731,
+       4367
+      ],
+      "target": [
+       2647,
+       325,
+       903
+      ],
+      "frames": 144
+     }
+    },
+    "transition": {
+     "from": "alto",
+     "to": "edificio_c_strada",
+     "sequence": "TR_alto_to_edificio_c_strada",
+     "frames": 120
+    },
+    "visible": [
+     "CT4",
+     "CT5",
+     "CT6",
+     "C13",
+     "C14",
+     "C15",
+     "C22",
+     "C23",
+     "C24",
+     "C25",
+     "C32",
+     "C33",
+     "C34",
+     "C41",
+     "C42",
+     "C43"
+    ],
+    "azimuth": 330,
+    "elevation": 35,
+    "distance_m": 60
+   },
+   {
+    "view": {
+     "id": "edificio_c_corte",
+     "label": "Edificio C · lato corte",
+     "sequence": "CAM_edificio_c_corte",
+     "overlay": true,
+     "focal": 14,
+     "group": "C",
+     "camera": {
+      "type": "move",
+      "from": [
+       1686,
+       3709,
+       2906
+      ],
+      "to": [
+       1096,
+       3605,
+       2906
+      ],
+      "target": [
+       1343,
+       -703,
+       903
+      ],
+      "frames": 144
+     }
+    },
+    "transition": {
+     "from": "alto",
+     "to": "edificio_c_corte",
+     "sequence": "TR_alto_to_edificio_c_corte",
+     "frames": 120
+    },
+    "visible": [
+     "CT2",
+     "C11",
+     "C12",
+     "C21",
+     "C22",
+     "C31",
+     "C32",
+     "C41",
+     "C42",
+     "C43"
+    ],
+    "azimuth": 100,
+    "elevation": 25,
+    "distance_m": 47
+   }
+  ],
+  "missing": [
+   "CT3"
+  ]
+ }
+}

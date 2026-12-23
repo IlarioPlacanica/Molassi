@@ -1,0 +1,62 @@
+{
+ "nord_est": {
+  "target": [
+   14196,
+   9803,
+   0
+  ],
+  "azimuth": 214,
+  "elevation": 35,
+  "distance": 48910,
+  "cam": [
+   -19096,
+   -12487,
+   28053
+  ]
+ },
+ "est": {
+  "target": [
+   -7311,
+   14102,
+   0
+  ],
+  "azimuth": 301,
+  "elevation": 35,
+  "distance": 61212,
+  "cam": [
+   18178,
+   -29078,
+   35110
+  ]
+ },
+ "centro": {
+  "target": [
+   -14235,
+   3047,
+   0
+  ],
+  "azimuth": 351,
+  "elevation": 35,
+  "distance": 76781,
+  "cam": [
+   47887,
+   -6780,
+   44040
+  ]
+ },
+ "balon": {
+  "target": [
+   5584,
+   -8772,
+   0
+  ],
+  "azimuth": 118,
+  "elevation": 35,
+  "distance": 46182,
+  "cam": [
+   -12032,
+   24706,
+   26489
+  ]
+ }
+}

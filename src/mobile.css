@@ -1,0 +1,303 @@
+/* =====================================================================================================
+   Mobile experience. Every rule is scoped under html.is-mobile (set in index.html for phones, portrait
+   and landscape), so the desktop layout is never affected. Elements marked .m-only exist only here.
+   Layout, bottom to top: navigation bar · bottom sheet (3 snap points, driven by src/mobile.js) ·
+   view chips riding on the sheet edge · the building · compact top bar.
+   ===================================================================================================== */
+.m-only { display: none; }
+
+.is-mobile {
+  --nav-h: calc(58px + env(safe-area-inset-bottom));
+  --sat: env(safe-area-inset-top);
+  --sheet-bg: rgba(23, 19, 16, .9);
+  --ease-out: cubic-bezier(.22, .9, .24, 1);
+  overscroll-behavior: none;
+  -webkit-text-size-adjust: 100%;
+}
+.is-mobile body { overscroll-behavior: none; -webkit-tap-highlight-color: transparent; }
+.is-mobile button, .is-mobile a, .is-mobile [role=button] { touch-action: manipulation; }
+.is-mobile svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+
+/* the stage rides up with the sheet so the building stays in the free part of the screen (set by mobile.js) */
+.is-mobile #stage { transform: translate3d(0, calc(-1 * var(--stage-shift, 0px)), 0); transition: transform .42s var(--ease-out); }
+.is-mobile.m-dragging #stage { transition: none; }
+.is-mobile body.m-immersive #stage { transform: none; }
+.is-mobile #frame { transform: translate3d(var(--stage-pan, 0px), var(--stage-pan-y, 0px), 0); }
+
+/* ---------- icon button (44px hit area, small glyph) ---------- */
+.is-mobile .m-ibtn { display: inline-grid; place-items: center; position: relative; width: 42px; height: 42px; border: 0; border-radius: 12px;
+  background: none; color: var(--ink); text-decoration: none; opacity: .9; }
+.is-mobile .m-ibtn svg { width: 21px; height: 21px; }
+.is-mobile .m-ibtn:active { background: rgba(244, 239, 230, .1); }
+.is-mobile .m-ibtn.on { background: rgba(244, 239, 230, .12); color: var(--accent); opacity: 1; }
+.is-mobile .m-ibtn .badge { position: absolute; top: 4px; right: 2px; margin: 0; min-width: 16px; height: 16px; padding: 0 4px; font-size: 9.5px;
+  background: var(--accent); color: #fff; }
+.is-mobile .m-ibtn .badge[hidden] { display: none; }
+
+/* ---------- top bar: logo + immersive + contact ---------- */
+.is-mobile #topbar { top: calc(var(--sat) + 8px); left: calc(10px + env(safe-area-inset-left)); right: calc(10px + env(safe-area-inset-right));
+  translate: none; width: auto; height: 48px; padding: 0 5px 0 9px; gap: 2px; border-radius: 14px;
+  background: rgba(24, 20, 17, .6); transition: opacity .25s, transform .25s; }
+.is-mobile #topbar nav { display: none; }
+.is-mobile .logo { margin-right: auto; gap: 9px; min-height: 44px; }
+.is-mobile .logo-mark { width: 28px; height: 28px; font-size: 16px; }
+.is-mobile .logo-text { font-size: 12.5px; letter-spacing: .3em; }
+.is-mobile #topbar .btn { padding: 0 13px; height: 34px; line-height: 34px; font-size: 10.5px; border-radius: 9px; margin-left: 2px; }
+
+/* ---------- bottom navigation ---------- */
+.is-mobile #m-nav { display: flex; position: fixed; z-index: 22; left: 0; right: 0; bottom: 0; height: var(--nav-h);
+  padding: 0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  background: rgba(19, 16, 13, .94); border-top: 1px solid var(--line);
+  -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); transition: opacity .25s; }
+.is-mobile #m-nav a { flex: 1; min-width: 0; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
+  text-decoration: none; color: var(--muted); font-size: 10.5px; font-weight: 600; letter-spacing: .03em; transition: color .2s; }
+.is-mobile #m-nav a span { max-width: 100%; padding: 0 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.is-mobile #m-nav a svg { width: 22px; height: 22px; transition: transform .2s; }
+.is-mobile #m-nav a.on { color: var(--ink); }
+.is-mobile #m-nav a.on::before { content: ""; position: absolute; top: -1px; left: 50%; width: 22px; height: 2px; margin-left: -11px; border-radius: 0 0 2px 2px; background: var(--accent); }
+.is-mobile #m-nav a:active svg { transform: scale(.9); }
+
+/* ---------- home ---------- */
+.is-mobile #hero { align-items: flex-end; padding: 0 22px calc(var(--nav-h) + 30px); transition: opacity .25s; }
+.is-mobile .hero-inner { padding: 0; }
+.is-mobile .eyebrow { font-size: 10.5px; letter-spacing: .3em; margin-bottom: 8px; }
+.is-mobile #hero h1 { font-size: clamp(46px, 15vw, 68px); margin-bottom: 10px; }
+.is-mobile .lead { font-size: 15px; line-height: 1.45; max-width: 30ch; margin: 0 auto 22px; }
+.is-mobile #hero .btn { padding: 0 24px; height: 46px; line-height: 46px; border-radius: 10px; }
+.is-mobile body[data-screen="home"] #vignette { background: linear-gradient(180deg, rgba(0,0,0,.4) 0%, transparent 20%, transparent 42%, rgba(0,0,0,.72) 100%); }
+.is-mobile #vignette { background: linear-gradient(180deg, rgba(0,0,0,.42) 0%, transparent 16%, transparent 78%, rgba(0,0,0,.3) 100%); }
+
+/* ---------- bottom sheet ---------- */
+.is-mobile .side { position: fixed; z-index: 18; left: 0; right: 0; top: auto; bottom: var(--nav-h); width: auto; max-height: none;
+  height: var(--sheet-max, 80dvh); flex-direction: column; gap: 0; overflow: hidden;
+  padding: 0 env(safe-area-inset-right) 0 env(safe-area-inset-left);
+  background: var(--sheet-bg); -webkit-backdrop-filter: blur(16px) saturate(1.1); backdrop-filter: blur(16px) saturate(1.1);
+  border: 1px solid var(--line); border-bottom: 0; border-radius: 18px 18px 0 0; box-shadow: 0 -10px 30px rgba(0, 0, 0, .28);
+  transform: translate3d(0, calc(var(--sheet-max, 80dvh) - var(--sheet-h, 0px)), 0);
+  transition: opacity .25s; will-change: transform; }
+.is-mobile .side.m-anim { transition: transform .42s var(--ease-out), opacity .25s; }
+.is-mobile #detail, .is-mobile #services, .is-mobile #location, .is-mobile .side.collapsed { bottom: var(--nav-h); max-height: none; }
+.is-mobile .side .card.glass { background: none; border: 0; border-radius: 0; -webkit-backdrop-filter: none; backdrop-filter: none; }
+
+.is-mobile .sheet-grip { display: flex; flex: none; justify-content: center; align-items: center; height: 22px; touch-action: none; cursor: grab; }
+.is-mobile .sheet-grip span { width: 38px; height: 4px; border-radius: 2px; background: rgba(244, 239, 230, .3); transition: background .2s; }
+.is-mobile .sheet-grip:active span { background: rgba(244, 239, 230, .6); }
+.is-mobile .side-head { flex: none; justify-content: flex-start; padding: 0 12px 10px 16px; touch-action: none; user-select: none; -webkit-user-select: none; }
+.is-mobile .side-head h2 { font-size: 23px; line-height: 1.15; text-shadow: none; }
+.is-mobile #location .side-head { flex-direction: column; align-items: flex-start; gap: 2px; }
+.is-mobile .m-sub { display: block; font-size: 12px; color: var(--muted); }
+
+/* scroll areas inside the sheets */
+.is-mobile .apt-panel, .is-mobile #d-body, .is-mobile #services-list, .is-mobile #places-list {
+  flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+.is-mobile .apt-panel::-webkit-scrollbar, .is-mobile #d-body::-webkit-scrollbar, .is-mobile #services-list::-webkit-scrollbar,
+.is-mobile #places-list::-webkit-scrollbar { display: none; }
+
+/* ---------- apartments sheet ---------- */
+.is-mobile #apartments .side-head { flex-direction: column; align-items: stretch; gap: 10px; padding-bottom: 8px; }
+.is-mobile #apartments .side-head h2 { display: none; }
+.is-mobile .m-sheet-title { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.is-mobile .m-title-txt { min-width: 0; }
+.is-mobile .m-title-txt strong { display: block; font: 500 23px/1.15 var(--serif); }
+.is-mobile .m-title-txt small { display: block; margin-top: 2px; font-size: 12px; color: var(--muted); white-space: nowrap; }
+.is-mobile .m-title-txt b { color: var(--ink); font-weight: 600; }
+.is-mobile .m-head-actions { display: flex; gap: 0; margin-right: -4px; }
+.is-mobile .m-quick { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; touch-action: pan-x; margin: 0 -12px 0 -16px; padding: 2px 12px 4px 16px; }
+.is-mobile .m-quick::-webkit-scrollbar { display: none; }
+.is-mobile .m-quick button { flex: none; position: relative; height: 32px; padding: 0 13px; border-radius: 999px; border: 1px solid var(--line);
+  background: rgba(244, 239, 230, .06); font-size: 12.5px; font-weight: 500; white-space: nowrap; transition: background .15s, color .15s; }
+.is-mobile .m-quick button::after { content: ""; position: absolute; inset: -6px -2px; }
+.is-mobile .m-quick button.on { background: var(--ink); color: #1c1814; border-color: transparent; }
+
+.is-mobile .side .panel-fab, .is-mobile .panel-top { display: none; }
+.is-mobile .side.collapsed .apt-panel, .is-mobile .side.collapsed .side-head { display: flex; }
+.is-mobile .apt-panel { padding: 4px 12px 18px; gap: 8px; }
+.is-mobile .list-head { display: none; }
+
+/* filters (opened from the header icon, the sheet goes to full height) */
+.is-mobile .filters.open .filters-body { max-height: none; overflow: visible; gap: 16px; padding: 6px 4px 0; border-bottom: 0; }
+.is-mobile input:not([type=range]):not([type=checkbox]), .is-mobile select, .is-mobile textarea { font-size: 16px; padding: 11px 12px; border-radius: 10px; }
+.is-mobile input:not([type=range]):not([type=checkbox]), .is-mobile select { height: 46px; }
+.is-mobile label, .is-mobile .field { font-size: 11.5px; gap: 6px; }
+.is-mobile .filters-body .chips button { height: 38px; padding: 0 16px; border-radius: 999px; font-size: 13px; }
+.is-mobile .rtrack { height: 34px; }
+.is-mobile .rtrack::before { top: 16px; }
+.is-mobile .rtrack input::-webkit-slider-thumb { width: 24px; height: 24px; box-shadow: 0 1px 6px rgba(0, 0, 0, .45); }
+.is-mobile .rtrack input::-moz-range-thumb { width: 24px; height: 24px; }
+.is-mobile .rvals { font-size: 13px; }
+.is-mobile .m-filters-foot { display: flex; gap: 8px; position: sticky; bottom: -18px; z-index: 2; margin: 0 -16px; padding: 12px 16px 18px;
+  background: linear-gradient(180deg, rgba(23, 19, 16, 0), rgba(23, 19, 16, .97) 30%); }
+.is-mobile .m-filters-foot .btn { height: 46px; border-radius: 10px; }
+.is-mobile .m-filters-foot .btn-ghost { flex: 1; }
+.is-mobile .m-filters-foot .btn-light { flex: 2; }
+.is-mobile .filters.open + .list-head + .list { margin-top: 4px; }
+
+/* apartment rows: title + price / status + facts + actions */
+.is-mobile .list { flex: none; overflow: visible; grid-template-columns: 1fr; gap: 6px; padding-right: 0; }
+.is-mobile .apt { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; grid-template-areas: "title title price" "status facts actions";
+  column-gap: 8px; row-gap: 2px; align-items: center; padding: 10px 4px 6px 14px; border-radius: 12px; background: rgba(244, 239, 230, .035);
+  transition: background .15s, border-color .15s, transform .15s; }
+.is-mobile .apt:active { transform: scale(.985); background: rgba(201, 138, 82, .14); }
+.is-mobile .apt-top { display: contents; }
+.is-mobile .apt h3 { grid-area: title; margin: 0; font-size: 17px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.is-mobile .apt .status { grid-area: status; padding: 0; background: none; color: var(--ink); font-size: 11.5px; font-weight: 500; }
+.is-mobile .apt.Sold .status { color: var(--muted); }
+.is-mobile .apt .m-facts { display: block; grid-area: facts; margin: 0; font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.is-mobile .apt .m-facts::before { content: "· "; }
+.is-mobile .apt dl { display: none; }
+.is-mobile .apt-price { grid-area: price; border: 0; padding: 0 10px 0 0; }
+.is-mobile .apt-price span { display: none; }
+.is-mobile .apt-price strong { font: 600 16px var(--serif); white-space: nowrap; }
+.is-mobile .apt-actions { grid-area: actions; display: flex; }
+.is-mobile .apt-actions .icon-btn { width: 38px; height: 34px; font-size: 16px; }
+
+/* ---------- detail sheet ---------- */
+.is-mobile #detail .side-head { gap: 4px; padding-left: 6px; }
+.is-mobile .back { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; font-size: 21px; }
+.is-mobile .back:active { background: rgba(244, 239, 230, .1); }
+.is-mobile #d-body { padding: 0 16px 18px; }
+.is-mobile .d-head .icon-btn { width: 40px; height: 36px; font-size: 18px; }
+.is-mobile .d-head { margin-top: -6px; }
+.is-mobile .d-summary { display: block; margin-top: 8px; }
+.is-mobile .ds-price { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.is-mobile .ds-price strong { font: 600 31px/1.05 var(--serif); }
+.is-mobile .ds-price small { font-size: 12px; color: var(--muted); }
+.is-mobile .ds-facts { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0; }
+.is-mobile .ds-facts span { padding: 6px 11px; border-radius: 999px; border: 1px solid var(--line); background: rgba(244, 239, 230, .05); font-size: 12.5px; }
+.is-mobile .ds-facts b { font-weight: 600; }
+/* contact | plan split in half; interiors (if any) full width below */
+.is-mobile .ds-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.is-mobile .ds-actions .btn { height: 46px; display: inline-flex; align-items: center; justify-content: center; border-radius: 10px; width: 100%; }
+.is-mobile .ds-actions .btn:only-child, .is-mobile .ds-actions .ds-wide { grid-column: 1 / -1; }
+.is-mobile .d-table { margin: 20px 0 6px; font-size: 13.5px; }
+.is-mobile .d-table th, .is-mobile .d-table td { padding: 11px 0; }
+.is-mobile .d-price, .is-mobile .d-actions { display: none; }
+
+/* ---------- services & location sheets ---------- */
+.is-mobile #services-list, .is-mobile #places-list { padding: 0 12px 18px 16px; }
+.is-mobile .service { grid-template-columns: 92px 1fr; gap: 12px; padding: 8px; border-radius: 12px; }
+.is-mobile .service img { width: 92px; border-radius: 8px; }
+.is-mobile .service strong { font-size: 16.5px; }
+.is-mobile .service small { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: 12px; line-height: 1.4; }
+.is-mobile .service:active { border-color: var(--accent); }
+.is-mobile #places-list h4 { position: sticky; top: 0; z-index: 1; margin: 0; padding: 12px 0 6px; background: rgba(23, 19, 16, .96); font-size: 11px; }
+.is-mobile .place { padding: 10px 0; font-size: 13.5px; }
+
+/* ---------- views: compact chips riding on top of the sheet ---------- */
+.is-mobile #views { z-index: 15; left: calc(10px + env(safe-area-inset-left)); right: auto; translate: none; bottom: calc(var(--nav-h) + 10px);
+  max-width: calc(100% - 20px - env(safe-area-inset-left) - env(safe-area-inset-right)); padding: 4px; gap: 0; border-radius: 999px;
+  overflow-x: auto; scrollbar-width: none; background: rgba(24, 20, 17, .62);
+  transform: translate3d(0, calc(-1 * var(--sheet-vis, 0px)), 0); transition: transform .42s var(--ease-out), opacity .2s; }
+.is-mobile #views::-webkit-scrollbar { display: none; }
+.is-mobile.m-dragging #views { transition: opacity .2s; }
+.is-mobile[data-sheet="full"] #views { opacity: 0; pointer-events: none; }
+.is-mobile .views-title { display: none; }
+.is-mobile #views-strip { gap: 2px; }
+.is-mobile .view-btn { display: flex; align-items: center; gap: 7px; height: 40px; padding: 0 13px 0 4px; border-radius: 999px; font-size: 12px; font-weight: 500;
+  white-space: nowrap; opacity: .82; transition: background .2s, opacity .2s; }
+.is-mobile .view-btn img { width: 32px; height: 32px; border-radius: 50%; border-width: 1.5px; }
+.is-mobile .view-btn.on { opacity: 1; background: rgba(244, 239, 230, .14); }
+
+/* ---------- building bar, compass, labels, tooltip ---------- */
+.is-mobile #group-bar { top: calc(var(--sat) + 66px); left: calc(10px + env(safe-area-inset-left)); translate: none; max-width: calc(100% - 20px);
+  overflow-x: auto; scrollbar-width: none; white-space: nowrap; padding: 4px 4px 4px 12px; gap: 4px; font-size: 12px; transition: opacity .25s; }
+.is-mobile #group-bar::-webkit-scrollbar { display: none; }
+.is-mobile #group-bar strong { font-size: 14px; }
+.is-mobile #group-bar .chip { flex: none; height: 32px; padding: 0 12px; }
+/* compass: right side, just above the view chips, riding on the sheet like them (clear of the building labels) */
+.is-mobile #compass { top: auto; right: calc(14px + env(safe-area-inset-right)); bottom: calc(var(--nav-h) + 76px); width: 34px; height: 34px;
+  transform: translate3d(0, calc(-1 * var(--sheet-vis, 0px)), 0); transition: transform .42s var(--ease-out), opacity .2s; }
+.is-mobile.m-dragging #compass { transition: opacity .2s; }
+.is-mobile[data-sheet="full"] #compass, .is-mobile body[data-screen="home"] #compass { opacity: 0; }
+.is-mobile .needle::before { top: 6px; border-width: 0 5px 11px; }
+.is-mobile .needle span { top: -15px; font-size: 9px; }
+.is-mobile #tooltip { display: none; }
+.is-mobile .building-label { padding: 5px 10px; border-radius: 8px; }
+.is-mobile .building-label strong { font-size: 14px; }
+.is-mobile .building-label span { font-size: 11px; }
+.is-mobile .building-label::after { bottom: -16px; height: 16px; }
+.is-mobile .place-label { font-size: 11px; padding: 3px 8px; }
+
+/* ---------- "vista" screen (units hidden) ---------- */
+.is-mobile body[data-screen="vista"] #m-vista { display: inline-flex; position: fixed; z-index: 20; left: 50%; translate: -50% 0;
+  bottom: calc(var(--nav-h) + 66px); align-items: center; gap: 8px; height: 44px; padding: 0 18px; border-radius: 999px;
+  background: var(--ink); color: #1c1814; text-decoration: none; font-size: 13px; font-weight: 600; box-shadow: 0 6px 20px rgba(0, 0, 0, .3);
+  animation: m-fade .3s ease both; }
+.is-mobile #m-vista svg { width: 18px; height: 18px; }
+
+/* ---------- immersive mode: only the building (and its labels) ---------- */
+.is-mobile body.m-immersive #topbar, .is-mobile body.m-immersive #m-nav, .is-mobile body.m-immersive .side, .is-mobile body.m-immersive #views,
+.is-mobile body.m-immersive #group-bar, .is-mobile body.m-immersive #compass, .is-mobile body.m-immersive #hero,
+.is-mobile body.m-immersive #m-vista { opacity: 0; pointer-events: none; }
+.is-mobile body.m-immersive #m-exit-imm { display: inline-flex; position: fixed; z-index: 30; right: calc(12px + env(safe-area-inset-right));
+  bottom: calc(14px + env(safe-area-inset-bottom)); align-items: center; gap: 6px; height: 42px; padding: 0 15px 0 11px; border-radius: 999px;
+  border: 1px solid var(--line); background: rgba(24, 20, 17, .7); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  font-size: 12px; font-weight: 600; animation: m-fade .3s ease both; }
+.is-mobile #m-exit-imm svg { width: 18px; height: 18px; }
+
+/* ---------- modals become bottom sheets ---------- */
+.is-mobile .modal { place-items: end stretch; }
+.is-mobile .modal-box { width: 100%; max-height: calc(100% - var(--sat) - 24px); border-radius: 20px 20px 0 0; border-bottom: 0;
+  padding: 30px 18px calc(20px + env(safe-area-inset-bottom)); overscroll-behavior: contain; animation: m-up .34s var(--ease-out) both; }
+.is-mobile .modal-box::before { content: ""; position: absolute; top: 8px; left: 50%; width: 38px; height: 4px; margin-left: -19px; border-radius: 2px; background: rgba(244, 239, 230, .3); }
+.is-mobile .modal-close { width: 42px; height: 42px; right: 8px; top: 10px; }
+.is-mobile .modal-box h3 { font-size: 26px; padding-right: 40px; }
+.is-mobile #contact-form { gap: 12px; }
+.is-mobile #contact-form .btn { height: 48px; border-radius: 10px; }
+.is-mobile .check { font-size: 13px; min-height: 44px; }
+.is-mobile .check input { width: 20px; height: 20px; }
+.is-mobile .cmp { display: block; overflow-x: auto; white-space: nowrap; font-size: 13px; }
+.is-mobile #toast { bottom: calc(var(--nav-h) + var(--sheet-vis, 0px) + 14px); max-width: calc(100% - 32px); text-align: center; }
+.is-mobile[data-sheet="full"] #toast { bottom: calc(var(--nav-h) + 70px); }
+
+@keyframes m-up { from { transform: translateY(100%); } }
+@keyframes m-fade { from { opacity: 0; } }
+
+/* ---------- phones in landscape: sheet becomes a left column, navigation a pill on the right ---------- */
+.is-mobile.is-landscape { --lw: min(264px, 31vw); --nav-h: 0px; }
+/* landscape: compact column so the building in the middle of the frame stays clear */
+.is-mobile.is-landscape .m-title-txt strong, .is-mobile.is-landscape .side-head h2 { font-size: 19px; }
+.is-mobile.is-landscape .m-title-txt small { font-size: 11px; }
+.is-mobile.is-landscape .m-head-actions .m-ibtn { width: 36px; height: 38px; }
+.is-mobile.is-landscape .side-head { padding: 0 8px 8px 12px; }
+.is-mobile.is-landscape .apt-panel { padding: 2px 8px 14px; }
+.is-mobile.is-landscape .m-quick { margin: 0 -8px 0 -12px; padding: 2px 8px 4px 12px; }
+.is-mobile.is-landscape .m-quick button { height: 30px; padding: 0 11px; font-size: 12px; }
+.is-mobile.is-landscape .apt { padding: 8px 2px 4px 10px; }
+.is-mobile.is-landscape .apt h3 { font-size: 15px; }
+.is-mobile.is-landscape .apt-price strong { font-size: 14px; }
+.is-mobile.is-landscape #d-body, .is-mobile.is-landscape #services-list, .is-mobile.is-landscape #places-list { padding-left: 12px; padding-right: 10px; }
+.is-mobile.is-landscape .ds-price strong { font-size: 24px; }
+.is-mobile.is-landscape .ds-actions .btn-ghost { padding: 0 12px; }
+.is-mobile.is-landscape .ds-actions .btn { font-size: 11px; letter-spacing: .05em; }
+.is-mobile.is-landscape #topbar { padding-left: 7px; }
+.is-mobile.is-landscape .logo-text { letter-spacing: .22em; }
+.is-mobile.is-landscape .m-filters-foot { margin: 0 -12px; padding: 10px 12px 16px; }
+.is-mobile.is-landscape #topbar { right: auto; width: var(--lw); height: 44px; top: calc(var(--sat) + 8px); }
+.is-mobile.is-landscape .side { left: calc(10px + env(safe-area-inset-left)); right: auto; width: var(--lw); bottom: calc(8px + env(safe-area-inset-bottom));
+  border-bottom: 1px solid var(--line); border-radius: 16px; padding: 0; }
+.is-mobile.is-landscape #detail, .is-mobile.is-landscape #services, .is-mobile.is-landscape #location { bottom: calc(8px + env(safe-area-inset-bottom)); }
+.is-mobile.is-landscape #m-nav { left: auto; right: calc(10px + env(safe-area-inset-right)); bottom: calc(8px + env(safe-area-inset-bottom));
+  height: 54px; padding: 0 4px; border: 1px solid var(--line); border-radius: 16px; }
+.is-mobile.is-landscape #m-nav a { flex: none; width: 78px; }
+.is-mobile.is-landscape #m-nav a.on::before { top: auto; bottom: 3px; border-radius: 2px; }
+.is-mobile.is-landscape #views { left: auto; right: calc(10px + env(safe-area-inset-right)); bottom: calc(70px + env(safe-area-inset-bottom));
+  max-width: calc(100% - var(--lw) - 40px); transform: none; }
+.is-mobile.is-landscape[data-sheet="full"] #views { opacity: 1; pointer-events: auto; }
+.is-mobile.is-landscape #group-bar { top: calc(var(--sat) + 10px); left: calc(var(--lw) + 22px + env(safe-area-inset-left)); max-width: calc(100% - var(--lw) - 100px); }
+.is-mobile.is-landscape #compass { top: calc(var(--sat) + 26px); bottom: auto; transform: none; }
+.is-mobile.is-landscape[data-sheet="full"] #compass { opacity: 1; }
+.is-mobile.is-landscape #hero { align-items: center; padding: 40px 24px 70px; }
+.is-mobile.is-landscape #hero h1 { font-size: clamp(38px, 13vh, 60px); }
+.is-mobile.is-landscape .lead { margin-bottom: 16px; }
+.is-mobile.is-landscape body[data-screen="vista"] #m-vista { left: calc(10px + env(safe-area-inset-left)); translate: none; bottom: calc(14px + env(safe-area-inset-bottom)); }
+.is-mobile.is-landscape #toast { bottom: calc(74px + env(safe-area-inset-bottom)); }
+.is-mobile.is-landscape .modal { place-items: center; }
+.is-mobile.is-landscape .modal-box { width: min(520px, calc(100% - 28px)); border-radius: 16px; border-bottom: 1px solid var(--line); max-height: calc(100% - 20px); }
+
+@media (prefers-reduced-motion: reduce) {
+  .is-mobile .side.m-anim, .is-mobile #views { transition: opacity .2s; }
+  .is-mobile .modal-box, .is-mobile #m-exit-imm, .is-mobile body[data-screen="vista"] #m-vista { animation: none; }
+}
+.is-mobile .m-filters-foot .btn { white-space: nowrap; }
+.is-mobile.is-landscape .m-filters-foot .btn { padding: 0 10px; letter-spacing: .04em; font-size: 11px; }

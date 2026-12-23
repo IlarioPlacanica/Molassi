@@ -1,0 +1,5577 @@
+[
+ {
+  "id": "BP_POI27_0",
+  "label": "BP_POI27",
+  "pos": [
+   -13966.331330775138,
+   7306.879474323184,
+   900.1305040669197
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -179.999954
+  ],
+  "scale": [
+   10.0,
+   10.0,
+   10.0
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -13966.331330775138,
+   7306.879474323184,
+   3400.1305040669195
+  ],
+  "type": "POI",
+  "tags": [
+   "Transportation",
+   "Surroundings"
+  ],
+  "info": {
+   "Name": "Fiochetto",
+   "Information": "8,11,18, N08",
+   "Footer": "",
+   "Color": {
+    "R": 0.005182,
+    "G": 0.508881,
+    "B": 1,
+    "A": 1
+   },
+   "Icon": "/Game/ArchVizExplorer/Textures/UI/Icons/T_Icon_Bus_01.T_Icon_Bus_01",
+   "Image": "/Game/ArchVizExplorer/Textures/UI/Images/T_Image_Bus_01.T_Image_Bus_01",
+   "Texture_360": "",
+   "Text_MediaButton": "",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "None"
+ },
+ {
+  "id": "BP_POI27_1",
+  "label": "BP_POI28",
+  "pos": [
+   16102.162441524475,
+   7774.208106710382,
+   900.1305040669233
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -179.999954
+  ],
+  "scale": [
+   10.0,
+   10.0,
+   10.0
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   16102.162441524475,
+   7774.208106710382,
+   3400.130504066923
+  ],
+  "type": "POI",
+  "tags": [
+   "Transportation",
+   "Surroundings"
+  ],
+  "info": {
+   "Name": "Dora Savona",
+   "Information": "8,18,50, N08 ",
+   "Footer": "",
+   "Color": {
+    "R": 0.005182,
+    "G": 0.508881,
+    "B": 1,
+    "A": 1
+   },
+   "Icon": "/Game/ArchVizExplorer/Textures/UI/Icons/T_Icon_Bus_01.T_Icon_Bus_01",
+   "Image": "/Game/ArchVizExplorer/Textures/UI/Images/T_Image_Bus_01.T_Image_Bus_01",
+   "Texture_360": "",
+   "Text_MediaButton": "",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "None"
+ },
+ {
+  "id": "BP_POI27_2",
+  "label": "BP_POI29",
+  "pos": [
+   14804.46576863154,
+   14842.996425067082,
+   900.1305040669197
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -140.06467422268514
+  ],
+  "scale": [
+   10.0,
+   10.0,
+   10.0
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   14804.46576863154,
+   14842.996425067082,
+   3400.1305040669195
+  ],
+  "type": "POI",
+  "tags": [
+   "Transportation",
+   "Surroundings"
+  ],
+  "info": {
+   "Name": "XI Febbraio",
+   "Information": "19, 3092, 3107, 3131, 3133, 3166",
+   "Footer": "",
+   "Color": {
+    "R": 0.005182,
+    "G": 0.508881,
+    "B": 1,
+    "A": 1
+   },
+   "Icon": "/Game/ArchVizExplorer/Textures/UI/Icons/T_Icon_Bus_01.T_Icon_Bus_01",
+   "Image": "/Game/ArchVizExplorer/Textures/UI/Images/T_Image_Bus_01.T_Image_Bus_01",
+   "Texture_360": "",
+   "Text_MediaButton": "",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "None"
+ },
+ {
+  "id": "BP_POI27_3",
+  "label": "BP_POI30",
+  "pos": [
+   -21085.633509376312,
+   12399.624828706135,
+   900.1305040669197
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -179.999954
+  ],
+  "scale": [
+   10.0,
+   10.0,
+   10.0
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -21085.633509376312,
+   12399.624828706135,
+   3400.1305040669195
+  ],
+  "type": "POI",
+  "tags": [
+   "Transportation",
+   "Surroundings"
+  ],
+  "info": {
+   "Name": "XI Febbraio",
+   "Information": "3,15,16 CS, 27 ",
+   "Footer": "",
+   "Color": {
+    "R": 0.005182,
+    "G": 0.508881,
+    "B": 1,
+    "A": 1
+   },
+   "Icon": "/Game/ArchVizExplorer/Textures/UI/Icons/T_Icon_Bus_01.T_Icon_Bus_01",
+   "Image": "/Game/ArchVizExplorer/Textures/UI/Images/T_Image_Bus_01.T_Image_Bus_01",
+   "Texture_360": "",
+   "Text_MediaButton": "",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "None"
+ },
+ {
+  "id": "BP_POI27_4",
+  "label": "BP_POI31",
+  "pos": [
+   16045.864832037507,
+   -16282.025366630845,
+   900.1305039999991
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -174.88063739697867
+  ],
+  "scale": [
+   10.0,
+   10.0,
+   10.0
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   16045.864832037507,
+   -16282.025366630845,
+   3400.130503999999
+  ],
+  "type": "POI",
+  "tags": [
+   "Transportation",
+   "Surroundings"
+  ],
+  "info": {
+   "Name": "Borgo Dora",
+   "Information": "4,11,19, 51, 92, 1085",
+   "Footer": "",
+   "Color": {
+    "R": 0.005182,
+    "G": 0.508881,
+    "B": 1,
+    "A": 1
+   },
+   "Icon": "/Game/ArchVizExplorer/Textures/UI/Icons/T_Icon_Bus_01.T_Icon_Bus_01",
+   "Image": "/Game/ArchVizExplorer/Textures/UI/Images/T_Image_Bus_01.T_Image_Bus_01",
+   "Texture_360": "",
+   "Text_MediaButton": "",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "None"
+ },
+ {
+  "id": "BP_POI_Amenity_Parking2_0",
+  "label": "BP_POI_Amenity_Parking2",
+  "pos": [
+   -3233.349658034078,
+   -8577.457019707655,
+   1057.0104527855146
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   4.1897838004306
+  ],
+  "scale": [
+   40.0,
+   50.0,
+   20.0
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -3233.349658034078,
+   -8577.457019707655,
+   1557.0104527855146
+  ],
+  "type": "POI",
+  "tags": [
+   "Amenities",
+   "Transportation_02"
+  ],
+  "info": {
+   "Name": "Parcheggio",
+   "Information": "",
+   "Footer": "",
+   "Color": {
+    "R": 0.056822,
+    "G": 0.163866,
+    "B": 0.395833,
+    "A": 1
+   },
+   "Icon": "/Game/ArchVizExplorer/Textures/UI/Icons/T_Icon_Parking_01.T_Icon_Parking_01",
+   "Image": "/Game/ArchVizExplorer/Textures/UI/Images/T_Image_Parking_01.T_Image_Parking_01",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "None"
+ },
+ {
+  "id": "BP_POI_Amenity_Parking2_1",
+  "label": "BP_POI_Amenity_Parking3",
+  "pos": [
+   595.2026243726402,
+   1443.447908360038,
+   -117.9717779086784
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   0.3787692319877103
+  ],
+  "scale": [
+   5.0,
+   5.0,
+   5.0
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   595.2026243726402,
+   1443.447908360038,
+   382.0282220913216
+  ],
+  "type": "POI",
+  "tags": [
+   "Amenities",
+   "Transportation_02"
+  ],
+  "info": {
+   "Name": "Parking",
+   "Information": "",
+   "Footer": "",
+   "Color": {
+    "R": 0.056822,
+    "G": 0.163866,
+    "B": 0.395833,
+    "A": 1
+   },
+   "Icon": "/Game/ArchVizExplorer/Textures/UI/Icons/T_Icon_Parking_01.T_Icon_Parking_01",
+   "Image": "/Game/ArchVizExplorer/Textures/UI/Images/T_Image_Parking_01.T_Image_Parking_01",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "None"
+ },
+ {
+  "id": "BP_POI_C_0",
+  "label": "BP_POI60",
+  "pos": [
+   -696.1733591558558,
+   -358.62420599999956,
+   881.6207843066429
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   89.761618
+  ],
+  "scale": [
+   11.73,
+   14.889999667182565,
+   3.1774999289773405
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -696.1733591558558,
+   -358.62420599999956,
+   3381.620784306643
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "B21",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "/Game/ArchVizExplorer/Textures/UI/Images/T_Image_Project_02.T_Image_Project_02",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "B21"
+ },
+ {
+  "id": "BP_POI_C_1",
+  "label": "BP_POI",
+  "pos": [
+   -1613.8686635243268,
+   2769.9559175546806,
+   82.90838245271101
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -6.000000000000001
+  ],
+  "scale": [
+   11.729999737814069,
+   4.5,
+   2.4699999447911978
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -1613.8686635243268,
+   2769.9559175546806,
+   2582.908382452711
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "AT1",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "AT1"
+ },
+ {
+  "id": "BP_POI_C_10",
+  "label": "BP_POI10",
+  "pos": [
+   35289.29751495818,
+   22900.487017567426,
+   2209.376401
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   35.37985475895163
+  ],
+  "scale": [
+   56.017498747911304,
+   72.46249838033691,
+   50.0
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   35289.29751495818,
+   22900.487017567426,
+   6209.3764009999995
+  ],
+  "type": "POI",
+  "tags": [
+   "Education",
+   "Surroundings"
+  ],
+  "info": {
+   "Name": "IAAD",
+   "Information": "",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 0,
+    "B": 0,
+    "A": 0.5
+   },
+   "Icon": "/Game/ArchVizExplorer/Textures/UI/Icons/T_Icon_Education_01.T_Icon_Education_01",
+   "Image": "/Game/ArchVizExplorer/Textures/UI/Images/MolassiSurroundings/IAAD.IAAD",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "None"
+ },
+ {
+  "id": "BP_POI_C_11",
+  "label": "BP_POI11",
+  "pos": [
+   -15659.988088146843,
+   -13.207733446481484,
+   2209.376407463306
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   4.0
+  ],
+  "scale": [
+   30.0,
+   80.0,
+   50.0
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -15659.988088146843,
+   -13.207733446481484,
+   6209.376407463305
+  ],
+  "type": "POI",
+  "tags": [
+   "Dining",
+   "Surroundings"
+  ],
+  "info": {
+   "Name": "Combo",
+   "Information": "",
+   "Footer": "",
+   "Color": {
+    "R": 0.6,
+    "G": 0.159,
+    "B": 0.012,
+    "A": 1
+   },
+   "Icon": "/Game/ArchVizExplorer/Textures/UI/Icons/T_Icon_Dining_01.T_Icon_Dining_01",
+   "Image": "/Game/ArchVizExplorer/Textures/UI/Images/MolassiSurroundings/Combo.Combo",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "None"
+ },
+ {
+  "id": "BP_POI_C_12",
+  "label": "BP_POI12",
+  "pos": [
+   30778.313524610832,
+   -34851.16467203096,
+   2209.376401
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   57.30191481174345
+  ],
+  "scale": [
+   50.0,
+   60.0,
+   50.0
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   30778.313524610832,
+   -34851.16467203096,
+   6209.3764009999995
+  ],
+  "type": "POI",
+  "tags": [
+   "Education",
+   "Surroundings"
+  ],
+  "info": {
+   "Name": "Scuola Holden",
+   "Information": "",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 0,
+    "B": 0,
+    "A": 0.5
+   },
+   "Icon": "/Game/ArchVizExplorer/Textures/UI/Icons/T_Icon_Education_01.T_Icon_Education_01",
+   "Image": "/Game/ArchVizExplorer/Textures/UI/Images/MolassiSurroundings/ScuolaHolden.ScuolaHolden",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "None"
+ },
+ {
+  "id": "BP_POI_C_13",
+  "label": "BP_POI13",
+  "pos": [
+   10844.600353681999,
+   -27937.552826149775,
+   2209.376401
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -8.030925752375651
+  ],
+  "scale": [
+   200.0,
+   25.0,
+   50.0
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   10844.600353681999,
+   -27937.552826149775,
+   6209.3764009999995
+  ],
+  "type": "POI",
+  "tags": [
+   "Shopping",
+   "Surroundings"
+  ],
+  "info": {
+   "Name": "Balon",
+   "Information": "",
+   "Footer": "",
+   "Color": {
+    "R": 0.07036,
+    "G": 0.304987,
+    "B": 0.896269,
+    "A": 1
+   },
+   "Icon": "/Game/ArchVizExplorer/Textures/UI/Icons/T_Icon_ShoppingCart_01.T_Icon_ShoppingCart_01",
+   "Image": "/Game/ArchVizExplorer/Textures/UI/Images/MolassiSurroundings/Balon.Balon",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "None"
+ },
+ {
+  "id": "BP_POI_C_14",
+  "label": "BP_POI14",
+  "pos": [
+   -24212.3245077201,
+   7817.94175364223,
+   2209.376401
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   4.959089436389631
+  ],
+  "scale": [
+   45.0,
+   45.0,
+   50.0
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -24212.3245077201,
+   7817.94175364223,
+   6209.3764009999995
+  ],
+  "type": "POI",
+  "tags": [
+   "Education",
+   "Surroundings"
+  ],
+  "info": {
+   "Name": "Scuola Materna ",
+   "Information": "",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 0,
+    "B": 0,
+    "A": 0.5
+   },
+   "Icon": "/Game/ArchVizExplorer/Textures/UI/Icons/T_Icon_Education_01.T_Icon_Education_01",
+   "Image": "/Game/ArchVizExplorer/Textures/UI/Images/MolassiSurroundings/ScuolaMaterna.ScuolaMaterna",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "None"
+ },
+ {
+  "id": "BP_POI_C_15",
+  "label": "BP_POI15",
+  "pos": [
+   -11238.901646949445,
+   26612.498109374552,
+   2209.376401
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   35.28430813054563
+  ],
+  "scale": [
+   15.0,
+   38.247499145101756,
+   50.0
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -11238.901646949445,
+   26612.498109374552,
+   6209.3764009999995
+  ],
+  "type": "POI",
+  "tags": [
+   "Education",
+   "Surroundings"
+  ],
+  "info": {
+   "Name": "Scuola Primaria",
+   "Information": "",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 0,
+    "B": 0,
+    "A": 0.5
+   },
+   "Icon": "/Game/ArchVizExplorer/Textures/UI/Icons/T_Icon_Education_01.T_Icon_Education_01",
+   "Image": "/Game/ArchVizExplorer/Textures/UI/Images/MolassiSurroundings/ScuolaPrimaria.ScuolaPrimaria",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "None"
+ },
+ {
+  "id": "BP_POI_C_16",
+  "label": "BP_POI16",
+  "pos": [
+   -4212.783599639055,
+   32074.60707683965,
+   2209.376401
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   47.571512096613226
+  ],
+  "scale": [
+   70.0,
+   15.0,
+   50.0
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -4212.783599639055,
+   32074.60707683965,
+   6209.3764009999995
+  ],
+  "type": "POI",
+  "tags": [
+   "Education",
+   "Surroundings"
+  ],
+  "info": {
+   "Name": "Istituto Superiore",
+   "Information": "",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 0,
+    "B": 0,
+    "A": 0.5
+   },
+   "Icon": "/Game/ArchVizExplorer/Textures/UI/Icons/T_Icon_Education_01.T_Icon_Education_01",
+   "Image": "/Game/ArchVizExplorer/Textures/UI/Images/MolassiSurroundings/IstitutoSuperiore.IstitutoSuperiore",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "None"
+ },
+ {
+  "id": "BP_POI_C_17",
+  "label": "BP_POI17",
+  "pos": [
+   -70272.76270922335,
+   19211.58212289717,
+   2209.376401
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   5.6419949478468485
+  ],
+  "scale": [
+   120.0,
+   150.0,
+   50.0
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -70272.76270922335,
+   19211.58212289717,
+   6209.3764009999995
+  ],
+  "type": "POI",
+  "tags": [
+   "Entertainment",
+   "Surroundings"
+  ],
+  "info": {
+   "Name": "Piazza Castello",
+   "Information": "",
+   "Footer": "",
+   "Color": {
+    "R": 0.012,
+    "G": 0.4,
+    "B": 0.012,
+    "A": 1
+   },
+   "Icon": "/Game/ArchVizExplorer/Textures/UI/Icons/Museum.Museum",
+   "Image": "/Game/ArchVizExplorer/Textures/UI/Images/MolassiSurroundings/PiazzaCastello.PiazzaCastello",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "None"
+ },
+ {
+  "id": "BP_POI_C_18",
+  "label": "BP_POI18",
+  "pos": [
+   -47806.85080616725,
+   13972.821976407859,
+   2209.376401
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   5.641995000000036
+  ],
+  "scale": [
+   120.0,
+   150.0,
+   50.0
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -47806.85080616725,
+   13972.821976407859,
+   6209.3764009999995
+  ],
+  "type": "POI",
+  "tags": [
+   "Entertainment",
+   "Surroundings"
+  ],
+  "info": {
+   "Name": "Palazzo Reale",
+   "Information": "",
+   "Footer": "",
+   "Color": {
+    "R": 0.012,
+    "G": 0.4,
+    "B": 0.012,
+    "A": 1
+   },
+   "Icon": "/Game/ArchVizExplorer/Textures/UI/Icons/Museum.Museum",
+   "Image": "/Game/ArchVizExplorer/Textures/UI/Images/MolassiSurroundings/PalazzoReale.PalazzoReale",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "None"
+ },
+ {
+  "id": "BP_POI_C_19",
+  "label": "BP_POI19",
+  "pos": [
+   -9715.096665710293,
+   110820.30084654292,
+   2209.376401
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   39.27576780967369
+  ],
+  "scale": [
+   250.0,
+   150.0,
+   50.0
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -9715.096665710293,
+   110820.30084654292,
+   6209.3764009999995
+  ],
+  "type": "POI",
+  "tags": [
+   "Education",
+   "Surroundings"
+  ],
+  "info": {
+   "Name": "Campus Einaudi",
+   "Information": "",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 0,
+    "B": 0,
+    "A": 0.5
+   },
+   "Icon": "/Game/ArchVizExplorer/Textures/UI/Icons/T_Icon_Education_01.T_Icon_Education_01",
+   "Image": "/Game/ArchVizExplorer/Textures/UI/Images/MolassiSurroundings/Campus.Campus",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "None"
+ },
+ {
+  "id": "BP_POI_C_2",
+  "label": "BP_POI2",
+  "pos": [
+   -1685.8471228443789,
+   2164.2785990594903,
+   82.90838300275732
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -6.000000000000001
+  ],
+  "scale": [
+   11.73,
+   6.6925,
+   2.47
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -1685.8471228443789,
+   2164.2785990594903,
+   2582.9083830027575
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "AT2",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "AT2"
+ },
+ {
+  "id": "BP_POI_C_20",
+  "label": "BP_POI20",
+  "pos": [
+   44969.61093596869,
+   30105.056324062563,
+   2209.376401
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   35.3545073146103
+  ],
+  "scale": [
+   120.0,
+   120.0,
+   50.0
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   44969.61093596869,
+   30105.056324062563,
+   6209.3764009999995
+  ],
+  "type": "POI",
+  "tags": [
+   "Entertainment",
+   "Surroundings"
+  ],
+  "info": {
+   "Name": "Nuvola Lavazza",
+   "Information": "",
+   "Footer": "",
+   "Color": {
+    "R": 0.012,
+    "G": 0.4,
+    "B": 0.012,
+    "A": 1
+   },
+   "Icon": "/Game/ArchVizExplorer/Textures/UI/Icons/Museum.Museum",
+   "Image": "/Game/ArchVizExplorer/Textures/UI/Images/MolassiSurroundings/Nuvola_Lavazza.Nuvola_Lavazza",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "None"
+ },
+ {
+  "id": "BP_POI_C_21",
+  "label": "BP_POI61",
+  "pos": [
+   -1229.4589556449725,
+   -981.4529721568873,
+   882.9800617213323
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   85.47755600000004
+  ],
+  "scale": [
+   10.904999756254256,
+   1.81,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -1229.4589556449725,
+   -981.4529721568873,
+   3382.9800617213314
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "B21",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "B21"
+ },
+ {
+  "id": "BP_POI_C_22",
+  "label": "BP_POI21",
+  "pos": [
+   888.1209004765965,
+   6678.106580282483,
+   244.37846467722488
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   89.999999302827
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   888.1209004765965,
+   6678.106580282483,
+   2744.3784646772247
+  ],
+  "type": "POI",
+  "tags": [
+   "Surroundings"
+  ],
+  "info": {
+   "Name": "Corso XI Febbraio",
+   "Information": "",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "None"
+ },
+ {
+  "id": "BP_POI_C_23",
+  "label": "BP_POI22",
+  "pos": [
+   -19380.17402924493,
+   6678.106558832895,
+   244.37846499999364
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -19380.17402924493,
+   6678.106558832895,
+   2744.3784649999934
+  ],
+  "type": "POI",
+  "tags": [
+   "Surroundings"
+  ],
+  "info": {
+   "Name": "Corso Regina",
+   "Information": "",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "None"
+ },
+ {
+  "id": "BP_POI_C_24",
+  "label": "BP_POI23",
+  "pos": [
+   -1590.8551945586962,
+   -3574.095047711722,
+   2209.376401
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   0.21903189633565212
+  ],
+  "scale": [
+   20.0,
+   20.0,
+   50.0
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -1590.8551945586962,
+   -3574.095047711722,
+   6209.3764009999995
+  ],
+  "type": "POI",
+  "tags": [
+   "Shopping",
+   "Surroundings"
+  ],
+  "info": {
+   "Name": "Carrefour Express",
+   "Information": "",
+   "Footer": "",
+   "Color": {
+    "R": 0.07036,
+    "G": 0.304987,
+    "B": 0.896269,
+    "A": 1
+   },
+   "Icon": "/Game/ArchVizExplorer/Textures/UI/Icons/T_Icon_ShoppingCart_01.T_Icon_ShoppingCart_01",
+   "Image": "/Game/ArchVizExplorer/Textures/UI/Images/MolassiSurroundings/Carrefour.Carrefour",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "None"
+ },
+ {
+  "id": "BP_POI_C_25",
+  "label": "BP_POI24",
+  "pos": [
+   -1869.0180956454712,
+   346.52737652226295,
+   82.90837874249277
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -6.000000000000001
+  ],
+  "scale": [
+   11.73,
+   2.5774999423883855,
+   2.47
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -1869.0180956454712,
+   346.52737652226295,
+   2582.908378742493
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "AT6",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "AT6"
+ },
+ {
+  "id": "BP_POI_C_26",
+  "label": "BP_POI25",
+  "pos": [
+   -1610.4512561333886,
+   2607.0610389727717,
+   516.6864275004198
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -6.000000000000001
+  ],
+  "scale": [
+   11.73,
+   7.55249983118847,
+   3.547499920707196
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -1610.4512561333886,
+   2607.0610389727717,
+   3016.68642750042
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "A16",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "A16"
+ },
+ {
+  "id": "BP_POI_C_27",
+  "label": "BP_POI26",
+  "pos": [
+   -1692.5380680052974,
+   1784.576789899868,
+   516.6864283644317
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -6.000000000000001
+  ],
+  "scale": [
+   11.73,
+   7.5525,
+   3.5475
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -1692.5380680052974,
+   1784.576789899868,
+   3016.686428364432
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "A15",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "/Game/ArchVizExplorer/Textures/UI/Images/T_Image_Project_02.T_Image_Project_02",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "A15"
+ },
+ {
+  "id": "BP_POI_C_29",
+  "label": "BP_POI32",
+  "pos": [
+   -1763.825561958523,
+   1004.8735550985118,
+   516.686428
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -6.000000000000001
+  ],
+  "scale": [
+   11.73,
+   7.5525,
+   3.5475
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -1763.825561958523,
+   1004.8735550985118,
+   3016.686428
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "A14",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "A14"
+ },
+ {
+  "id": "BP_POI_C_3",
+  "label": "BP_POI3",
+  "pos": [
+   -1743.6985293030243,
+   1623.5187101571485,
+   82.90838287298328
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -6.000000000000001
+  ],
+  "scale": [
+   11.73,
+   3.237499927636236,
+   2.47
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -1743.6985293030243,
+   1623.5187101571485,
+   2582.908382872983
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "AT3",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "AT3"
+ },
+ {
+  "id": "BP_POI_C_30",
+  "label": "BP_POI62",
+  "pos": [
+   -731.0712348503074,
+   -996.9516310000002,
+   887.9593400318141
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191099999998
+  ],
+  "scale": [
+   11.73,
+   5.2625,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -731.0712348503074,
+   -996.9516310000002,
+   3387.959340031813
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "B22",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "B22"
+ },
+ {
+  "id": "BP_POI_C_31",
+  "label": "BP_POI63",
+  "pos": [
+   43.63377704306161,
+   -979.437241,
+   891.5197725638988
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191099999998
+  ],
+  "scale": [
+   11.73,
+   7.2225,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   43.63377704306161,
+   -979.437241,
+   3391.5197725638977
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "B23",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "B23"
+ },
+ {
+  "id": "BP_POI_C_32",
+  "label": "BP_POI33",
+  "pos": [
+   -1815.9519014615992,
+   417.996748053786,
+   516.686428
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -6.000000000000001
+  ],
+  "scale": [
+   11.73,
+   4.0,
+   3.5475
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -1815.9519014615992,
+   417.996748053786,
+   3016.686428
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "A13",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "A13"
+ },
+ {
+  "id": "BP_POI_C_34",
+  "label": "BP_POI34",
+  "pos": [
+   -1994.5093708960544,
+   -924.7304498181547,
+   82.90836158569027
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -90.02702330145928
+  ],
+  "scale": [
+   11.73,
+   8.564999808557332,
+   2.47
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -1994.5093708960544,
+   -924.7304498181547,
+   2582.9083615856903
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "AT7",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "AT7"
+ },
+ {
+  "id": "BP_POI_C_35",
+  "label": "BP_POI35",
+  "pos": [
+   -1994.5093701114872,
+   -924.7304494338612,
+   496.8576982836915
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -90.02702299999999
+  ],
+  "scale": [
+   11.73,
+   8.565,
+   2.47
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -1994.5093701114872,
+   -924.7304494338612,
+   2996.8576982836917
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "A11",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "A11"
+ },
+ {
+  "id": "BP_POI_C_36",
+  "label": "BP_POI36",
+  "pos": [
+   -374.5060902459986,
+   -358.62420625972817,
+   185.07056512068752
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   89.76161768599323
+  ],
+  "scale": [
+   11.73,
+   8.422499811742455,
+   2.47
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -374.5060902459986,
+   -358.62420625972817,
+   2685.0705651206877
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "BT1",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "BT1"
+ },
+ {
+  "id": "BP_POI_C_37",
+  "label": "BP_POI37",
+  "pos": [
+   -1295.2844064413143,
+   -1009.7072762401795,
+   201.54167790865966
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191105275932
+  ],
+  "scale": [
+   11.73,
+   5.262499882373959,
+   2.47
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -1295.2844064413143,
+   -1009.7072762401795,
+   2701.5416779086595
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "BT2",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "BT2"
+ },
+ {
+  "id": "BP_POI_C_38",
+  "label": "BP_POI65",
+  "pos": [
+   661.9340371987772,
+   -161.81825999999978,
+   884.3465724455946
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   89.761618
+  ],
+  "scale": [
+   6.695,
+   3.57,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   661.9340371987772,
+   -161.81825999999978,
+   3384.3465724455937
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "B24",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "B24"
+ },
+ {
+  "id": "BP_POI_C_39",
+  "label": "BP_POI38",
+  "pos": [
+   -731.0712343168848,
+   -996.9516311623803,
+   201.5416781720284
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191105275932
+  ],
+  "scale": [
+   11.73,
+   5.2625,
+   2.47
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -731.0712343168848,
+   -996.9516311623803,
+   2701.5416781720282
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "BT3",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "BT3"
+ },
+ {
+  "id": "BP_POI_C_4",
+  "label": "BP_POI4",
+  "pos": [
+   -1774.5425081113754,
+   1258.2554875935582,
+   82.90837932390036
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -6.000000000000001
+  ],
+  "scale": [
+   11.73,
+   3.2375,
+   2.47
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -1774.5425081113754,
+   1258.2554875935582,
+   2582.9083793239006
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "AT4",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "AT4"
+ },
+ {
+  "id": "BP_POI_C_40",
+  "label": "BP_POI39",
+  "pos": [
+   43.63377267462192,
+   -979.437240871953,
+   201.5416829352675
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191105275932
+  ],
+  "scale": [
+   11.73,
+   7.222499838564545,
+   2.47
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   43.63377267462192,
+   -979.437240871953,
+   2701.5416829352675
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "BT4",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "BT4"
+ },
+ {
+  "id": "BP_POI_C_41",
+  "label": "BP_POI64",
+  "pos": [
+   893.8240492606242,
+   -979.437227,
+   883.7973877597219
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191099999998
+  ],
+  "scale": [
+   11.73,
+   7.2225,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   893.8240492606242,
+   -979.437227,
+   3383.797387759721
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "B24",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "B24"
+ },
+ {
+  "id": "BP_POI_C_42",
+  "label": "BP_POI40",
+  "pos": [
+   711.8123879392031,
+   -964.3311803296859,
+   201.54168619469618
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191105275932
+  ],
+  "scale": [
+   11.73,
+   3.4949999218806624,
+   2.47
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   711.8123879392031,
+   -964.3311803296859,
+   2701.541686194696
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "BT5",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "BT5"
+ },
+ {
+  "id": "BP_POI_C_43",
+  "label": "BP_POI41",
+  "pos": [
+   1277.5851359063213,
+   -951.5402930000037,
+   201.54168822388425
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191105275932
+  ],
+  "scale": [
+   11.73,
+   6.8799998462200165,
+   2.47
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   1277.5851359063213,
+   -951.5402930000037,
+   2701.541688223884
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "CT3",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "CT3"
+ },
+ {
+  "id": "BP_POI_C_44",
+  "label": "BP_POI42",
+  "pos": [
+   2067.3389511642185,
+   -951.5402942766002,
+   201.5416895226992
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191099999998
+  ],
+  "scale": [
+   11.73,
+   6.88,
+   2.47
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   2067.3389511642185,
+   -951.5402942766002,
+   2701.541689522699
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "CT4",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "CT4"
+ },
+ {
+  "id": "BP_POI_C_45",
+  "label": "BP_POI43",
+  "pos": [
+   2915.879002671366,
+   -1197.103790930618,
+   201.54169010724215
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191099999998
+  ],
+  "scale": [
+   6.612499852199107,
+   9.319999791681767,
+   2.47
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   2915.879002671366,
+   -1197.103790930618,
+   2701.541690107242
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "CT5",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "CT5"
+ },
+ {
+  "id": "BP_POI_C_46",
+  "label": "BP_POI44",
+  "pos": [
+   727.6732397572507,
+   -333.78014160874517,
+   185.07057055173252
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   89.761618
+  ],
+  "scale": [
+   11.73,
+   4.249999905005097,
+   2.47
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   727.6732397572507,
+   -333.78014160874517,
+   2685.0705705517325
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "BT6",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "BT6"
+ },
+ {
+  "id": "BP_POI_C_47",
+  "label": "BP_POI45",
+  "pos": [
+   1300.7481870999623,
+   -333.780142,
+   185.0705620990652
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   89.761618
+  ],
+  "scale": [
+   11.73,
+   6.709999850019813,
+   2.47
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   1300.7481870999623,
+   -333.780142,
+   2685.0705620990652
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "CT2",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "CT2"
+ },
+ {
+  "id": "BP_POI_C_48",
+  "label": "BP_POI46",
+  "pos": [
+   1828.308623755193,
+   -333.78014949931315,
+   185.0705705517316
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   89.761618
+  ],
+  "scale": [
+   11.73,
+   3.2699999269098043,
+   2.47
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   1828.308623755193,
+   -333.78014949931315,
+   2685.0705705517316
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "BT6",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "CT1"
+ },
+ {
+  "id": "BP_POI_C_49",
+  "label": "BP_POI47",
+  "pos": [
+   3197.701942600227,
+   -430.5209661132419,
+   201.54168984561792
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191099999998
+  ],
+  "scale": [
+   6.557499853428453,
+   3.737499916460365,
+   2.47
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   3197.701942600227,
+   -430.5209661132419,
+   2701.541689845618
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "CT6",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "CT6"
+ },
+ {
+  "id": "BP_POI_C_5",
+  "label": "BP_POI5",
+  "pos": [
+   -1823.0214419365009,
+   790.6174077108953,
+   82.90837113342673
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -6.000000000000001
+  ],
+  "scale": [
+   11.73,
+   5.604999874718487,
+   2.47
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -1823.0214419365009,
+   790.6174077108953,
+   2582.908371133427
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "AT4",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "AT5"
+ },
+ {
+  "id": "BP_POI_C_50",
+  "label": "BP_POI48",
+  "pos": [
+   -485.90444920674116,
+   -358.624206000004,
+   520.3394086567436
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   89.761618
+  ],
+  "scale": [
+   11.73,
+   10.714999760501087,
+   3.5475
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -485.90444920674116,
+   -358.624206000004,
+   3020.3394086567437
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "B11",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "B11"
+ },
+ {
+  "id": "BP_POI_C_51",
+  "label": "BP_POI49",
+  "pos": [
+   -1204.2707803170608,
+   -645.389482281433,
+   520.3394123566757
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   85.47755582124756
+  ],
+  "scale": [
+   17.899999599903822,
+   1.8099999595433474,
+   3.5475
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -1204.2707803170608,
+   -645.389482281433,
+   3020.339412356676
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "A12",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "A12"
+ },
+ {
+  "id": "BP_POI_C_52",
+  "label": "BP_POI50",
+  "pos": [
+   -731.0712347339474,
+   -996.9516310000037,
+   520.1036989770254
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191099999998
+  ],
+  "scale": [
+   11.73,
+   5.2625,
+   3.5475
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -731.0712347339474,
+   -996.9516310000037,
+   3020.1036989770255
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "B12",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "B12"
+ },
+ {
+  "id": "BP_POI_C_53",
+  "label": "BP_POI51",
+  "pos": [
+   43.63377292078121,
+   -979.4372410000001,
+   520.7193467075263
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191099999998
+  ],
+  "scale": [
+   11.73,
+   7.2225,
+   3.5475
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   43.63377292078121,
+   -979.4372410000001,
+   3020.7193467075263
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "B12",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "B12"
+ },
+ {
+  "id": "BP_POI_C_54",
+  "label": "BP_POI66",
+  "pos": [
+   1451.836627493228,
+   -979.437256,
+   881.0339997627839
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191099999998
+  ],
+  "scale": [
+   11.73,
+   3.2325,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   1451.836627493228,
+   -979.437256,
+   3381.033999762783
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "C22",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "C22"
+ },
+ {
+  "id": "BP_POI_C_55",
+  "label": "BP_POI53",
+  "pos": [
+   1451.8366268983218,
+   -979.437256203725,
+   520.7193460170254
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191099999998
+  ],
+  "scale": [
+   11.73,
+   3.2324999277479947,
+   3.5475
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   1451.8366268983218,
+   -979.437256203725,
+   3020.7193460170256
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "C12",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "C12"
+ },
+ {
+  "id": "BP_POI_C_56",
+  "label": "BP_POI52",
+  "pos": [
+   893.8240493449962,
+   -979.4372273532734,
+   520.7193470019819
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191099999998
+  ],
+  "scale": [
+   11.73,
+   7.2225,
+   3.5475
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   893.8240493449962,
+   -979.4372273532734,
+   3020.719347001982
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "B14",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "B14"
+ },
+ {
+  "id": "BP_POI_C_57",
+  "label": "BP_POI54",
+  "pos": [
+   2047.8969972705104,
+   -979.4372543961098,
+   520.7193462346626
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191099999998
+  ],
+  "scale": [
+   11.73,
+   6.569999853149056,
+   3.5475
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   2047.8969972705104,
+   -979.4372543961098,
+   3020.7193462346627
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "C13",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "C13"
+ },
+ {
+  "id": "BP_POI_C_58",
+  "label": "BP_POI67",
+  "pos": [
+   1264.0631639915675,
+   -358.62420600000024,
+   885.0151258521748
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   89.761618
+  ],
+  "scale": [
+   11.73,
+   7.2025,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   1264.0631639915675,
+   -358.62420600000024,
+   3385.0151258521746
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "C22",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "/Game/ArchVizExplorer/Textures/UI/Images/T_Image_Project_02.T_Image_Project_02",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "C22"
+ },
+ {
+  "id": "BP_POI_C_59",
+  "label": "BP_POI55",
+  "pos": [
+   2915.8790027530326,
+   -1197.1037910000023,
+   522.220097810437
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191099999998
+  ],
+  "scale": [
+   6.6125,
+   9.32,
+   3.5475
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   2915.8790027530326,
+   -1197.1037910000023,
+   3022.220097810437
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "C14",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "C14"
+ },
+ {
+  "id": "BP_POI_C_6",
+  "label": "BP_POI6",
+  "pos": [
+   -46326.4871391272,
+   44649.6588310277,
+   2209.3764010343184
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   29.12270650670203
+  ],
+  "scale": [
+   200.0,
+   400.0,
+   50.0
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -46326.4871391272,
+   44649.6588310277,
+   6209.376401034318
+  ],
+  "type": "POI",
+  "tags": [
+   "Entertainment",
+   "Surroundings"
+  ],
+  "info": {
+   "Name": "Giardini Reali",
+   "Information": "",
+   "Footer": "",
+   "Color": {
+    "R": 0.012,
+    "G": 0.4,
+    "B": 0.012,
+    "A": 1
+   },
+   "Icon": "/Game/ArchVizExplorer/Textures/UI/Icons/T_Icon_Nature_01.T_Icon_Nature_01",
+   "Image": "/Game/ArchVizExplorer/Textures/UI/Images/MolassiSurroundings/GiardiniReali.GiardiniReali",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "None"
+ },
+ {
+  "id": "BP_POI_C_60",
+  "label": "BP_POI56",
+  "pos": [
+   3197.701943,
+   -430.5209665336911,
+   524.4959746102754
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191099999998
+  ],
+  "scale": [
+   6.5575,
+   3.7375,
+   3.5475
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   3197.701943,
+   -430.5209665336911,
+   3024.4959746102754
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "C15",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "C15"
+ },
+ {
+  "id": "BP_POI_C_61",
+  "label": "BP_POI57",
+  "pos": [
+   653.6684928909782,
+   -161.81825980381353,
+   520.3394134292126
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   89.761618
+  ],
+  "scale": [
+   6.694999850355089,
+   3.569999920204282,
+   3.5475
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   653.6684928909782,
+   -161.81825980381353,
+   3020.3394134292125
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "B14",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "/Game/ArchVizExplorer/Textures/UI/Images/T_Image_Project_02.T_Image_Project_02",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "B14"
+ },
+ {
+  "id": "BP_POI_C_62",
+  "label": "BP_POI58",
+  "pos": [
+   1264.0631634359656,
+   -358.6242059999965,
+   520.3393606890324
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   89.761618
+  ],
+  "scale": [
+   11.73,
+   7.20249983901158,
+   3.5475
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   1264.0631634359656,
+   -358.6242059999965,
+   3020.339360689032
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "C12",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "C12"
+ },
+ {
+  "id": "BP_POI_C_63",
+  "label": "BP_POI59",
+  "pos": [
+   1839.4436610095986,
+   -161.81826000000234,
+   520.339411344319
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   89.761618
+  ],
+  "scale": [
+   6.695,
+   2.2874999488703907,
+   3.5475
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   1839.4436610095986,
+   -161.81826000000234,
+   3020.339411344319
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "C11",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "/Game/ArchVizExplorer/Textures/UI/Images/T_Image_Project_02.T_Image_Project_02",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "C11"
+ },
+ {
+  "id": "BP_POI_C_64",
+  "label": "BP_POI68",
+  "pos": [
+   1839.4436617283964,
+   -161.81826,
+   874.2125696602939
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   89.761618
+  ],
+  "scale": [
+   6.695,
+   2.2875,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   1839.4436617283964,
+   -161.81826,
+   3374.212569660293
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "C21",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "C21"
+ },
+ {
+  "id": "BP_POI_C_65",
+  "label": "BP_POI69",
+  "pos": [
+   2047.8969947251733,
+   -979.437254,
+   883.5356188016597
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191099999998
+  ],
+  "scale": [
+   11.73,
+   6.57,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   2047.8969947251733,
+   -979.437254,
+   3383.5356188016594
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "C23",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "C23"
+ },
+ {
+  "id": "BP_POI_C_66",
+  "label": "BP_POI70",
+  "pos": [
+   2915.879003,
+   -1197.1037897533465,
+   879.0830934055692
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191099999998
+  ],
+  "scale": [
+   6.6125,
+   9.32,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   2915.879003,
+   -1197.1037897533465,
+   3379.0830934055684
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "C24",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "C24"
+ },
+ {
+  "id": "BP_POI_C_67",
+  "label": "BP_POI71",
+  "pos": [
+   3197.701943,
+   -430.52096776245213,
+   886.4739365381658
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191099999998
+  ],
+  "scale": [
+   6.5575,
+   3.7375,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   3197.701943,
+   -430.52096776245213,
+   3386.4739365381656
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "C25",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "C25"
+ },
+ {
+  "id": "BP_POI_C_68",
+  "label": "BP_POI72",
+  "pos": [
+   -485.9044495984407,
+   -358.62420599999933,
+   1231.3702462398937
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   89.761618
+  ],
+  "scale": [
+   11.73,
+   10.715,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -485.9044495984407,
+   -358.62420599999933,
+   3731.370246239893
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "B31",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "B31"
+ },
+ {
+  "id": "BP_POI_C_69",
+  "label": "BP_POI73",
+  "pos": [
+   -1253.6329829898648,
+   -358.62420600000115,
+   1231.3702349558519
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   89.761618
+  ],
+  "scale": [
+   11.73,
+   3.7774999155662954,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -1253.6329829898648,
+   -358.62420600000115,
+   3731.3702349558516
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "B32",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "B32"
+ },
+ {
+  "id": "BP_POI_C_7",
+  "label": "BP_POI7",
+  "pos": [
+   -17656.642327255293,
+   -17875.252747599625,
+   2209.376401
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   6.000000000000027
+  ],
+  "scale": [
+   200.0,
+   200.0,
+   50.0
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -17656.642327255293,
+   -17875.252747599625,
+   6209.3764009999995
+  ],
+  "type": "POI",
+  "tags": [
+   "Shopping",
+   "Surroundings"
+  ],
+  "info": {
+   "Name": "Mercato di Porta Palazzo",
+   "Information": "",
+   "Footer": "",
+   "Color": {
+    "R": 0.07036,
+    "G": 0.304987,
+    "B": 0.896269,
+    "A": 1
+   },
+   "Icon": "/Game/ArchVizExplorer/Textures/UI/Icons/T_Icon_ShoppingCart_01.T_Icon_ShoppingCart_01",
+   "Image": "/Game/ArchVizExplorer/Textures/UI/Images/MolassiSurroundings/PortaPalazzo.PortaPalazzo",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "None"
+ },
+ {
+  "id": "BP_POI_C_70",
+  "label": "BP_POI74",
+  "pos": [
+   -1229.45895568953,
+   -981.4529719999996,
+   1222.5937393741801
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   85.47755600000004
+  ],
+  "scale": [
+   10.905,
+   1.81,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -1229.45895568953,
+   -981.4529719999996,
+   3722.593739374179
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "B32",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "B32"
+ },
+ {
+  "id": "BP_POI_C_71",
+  "label": "BP_POI75",
+  "pos": [
+   -731.0712301797123,
+   -996.9516310000002,
+   1227.4435718148836
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191099999998
+  ],
+  "scale": [
+   11.73,
+   5.2625,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -731.0712301797123,
+   -996.9516310000002,
+   3727.4435718148834
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "B33",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "B33"
+ },
+ {
+  "id": "BP_POI_C_72",
+  "label": "BP_POI76",
+  "pos": [
+   227.94535710909668,
+   -979.4372409999979,
+   1232.9005278544016
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191099999998
+  ],
+  "scale": [
+   11.73,
+   10.784999758936465,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   227.94535710909668,
+   -979.4372409999979,
+   3732.900527854401
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "B34",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "B34"
+ },
+ {
+  "id": "BP_POI_C_73",
+  "label": "BP_POI77",
+  "pos": [
+   832.6866438136099,
+   -161.81825999999978,
+   1233.0326607181557
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   89.761618
+  ],
+  "scale": [
+   6.695,
+   6.867499846499413,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   832.6866438136099,
+   -161.81825999999978,
+   3733.032660718155
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "B34",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "/Game/ArchVizExplorer/Textures/UI/Images/T_Image_Project_02.T_Image_Project_02",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "B34"
+ },
+ {
+  "id": "BP_POI_C_74",
+  "label": "BP_POI78",
+  "pos": [
+   1246.0518069412396,
+   -979.437227,
+   1232.2107348345205
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191099999998
+  ],
+  "scale": [
+   11.73,
+   7.2225,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   1246.0518069412396,
+   -979.437227,
+   3732.21073483452
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "C32",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "C32"
+ },
+ {
+  "id": "BP_POI_C_75",
+  "label": "BP_POI79",
+  "pos": [
+   1417.8614742754114,
+   -161.81826,
+   1233.0326689752412
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   89.761618
+  ],
+  "scale": [
+   6.695,
+   4.107499908190221,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   1417.8614742754114,
+   -161.81826,
+   3733.032668975241
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "C32",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "C32"
+ },
+ {
+  "id": "BP_POI_C_77",
+  "label": "BP_POI80",
+  "pos": [
+   1839.4436599235253,
+   -161.81826,
+   1239.137717810503
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   89.761618
+  ],
+  "scale": [
+   6.695,
+   2.2875,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   1839.4436599235253,
+   -161.81826,
+   3739.137717810502
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "C31",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "C31"
+ },
+ {
+  "id": "BP_POI_C_78",
+  "label": "BP_POI81",
+  "pos": [
+   2915.879002712207,
+   -830.7585652666538,
+   1237.8138756814421
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191099999998
+  ],
+  "scale": [
+   14.117499684449285,
+   9.32,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   2915.879002712207,
+   -830.7585652666538,
+   3737.8138756814415
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "C34",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "C34"
+ },
+ {
+  "id": "BP_POI_C_79",
+  "label": "BP_POI82",
+  "pos": [
+   2047.8969947122253,
+   -979.437254,
+   1242.2664122840436
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191099999998
+  ],
+  "scale": [
+   11.73,
+   6.57,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   2047.8969947122253,
+   -979.437254,
+   3742.2664122840433
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "C33",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "C33"
+ },
+ {
+  "id": "BP_POI_C_8",
+  "label": "BP_POI8",
+  "pos": [
+   -31592.896080277784,
+   -959.354951496502,
+   2209.376401
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   4.0
+  ],
+  "scale": [
+   200.0,
+   100.0,
+   50.0
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -31592.896080277784,
+   -959.354951496502,
+   6209.3764009999995
+  ],
+  "type": "POI",
+  "tags": [
+   "Entertainment",
+   "Surroundings"
+  ],
+  "info": {
+   "Name": "Porta Palatina",
+   "Information": "",
+   "Footer": "",
+   "Color": {
+    "R": 0.012,
+    "G": 0.4,
+    "B": 0.012,
+    "A": 1
+   },
+   "Icon": "/Game/ArchVizExplorer/Textures/UI/Icons/T_Icon_Nature_01.T_Icon_Nature_01",
+   "Image": "/Game/ArchVizExplorer/Textures/UI/Images/MolassiSurroundings/PortaPalatina.PortaPalatina",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "None"
+ },
+ {
+  "id": "BP_POI_C_81",
+  "label": "BP_POI83",
+  "pos": [
+   -696.1733703282279,
+   -358.6242058366461,
+   1576.9722849214809
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   89.761618
+  ],
+  "scale": [
+   11.73,
+   14.89,
+   3.1775
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -696.1733703282279,
+   -358.6242058366461,
+   4076.972284921481
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "B41",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "/Game/ArchVizExplorer/Textures/UI/Images/T_Image_Project_02.T_Image_Project_02",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "/Game/Main.Main:PersistentLevel.TriggerVolume_2",
+  "rowname": "B41"
+ },
+ {
+  "id": "BP_POI_C_82",
+  "label": "BP_POI84",
+  "pos": [
+   -1229.4589564974738,
+   -981.4529719999996,
+   1573.012583304983
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   85.47755600000004
+  ],
+  "scale": [
+   10.905,
+   1.81,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -1229.4589564974738,
+   -981.4529719999996,
+   4073.0125833049824
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "B41",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "/Game/Main.Main:PersistentLevel.TriggerVolume_2",
+  "rowname": "B41"
+ },
+ {
+  "id": "BP_POI_C_83",
+  "label": "BP_POI85",
+  "pos": [
+   -731.0712280211384,
+   -996.9516310000021,
+   1565.767132560296
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191099999998
+  ],
+  "scale": [
+   11.73,
+   5.2625,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -731.0712280211384,
+   -996.9516310000021,
+   4065.767132560295
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "B42",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "/Game/Main.Main:PersistentLevel.TriggerVolume_2",
+  "rowname": "B42"
+ },
+ {
+  "id": "BP_POI_C_84",
+  "label": "BP_POI86",
+  "pos": [
+   43.63377699999932,
+   -979.4372416721075,
+   1564.492901649082
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191099999998
+  ],
+  "scale": [
+   11.73,
+   7.2225,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   43.63377699999932,
+   -979.4372416721075,
+   4064.492901649081
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "B43",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "/Game/Main.Main:PersistentLevel.TriggerVolume_2",
+  "rowname": "B43"
+ },
+ {
+  "id": "BP_POI_C_85",
+  "label": "BP_POI87",
+  "pos": [
+   893.8240501527874,
+   -979.437227,
+   1571.654679756578
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191099999998
+  ],
+  "scale": [
+   11.73,
+   7.2225,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   893.8240501527874,
+   -979.437227,
+   4071.654679756577
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "B44",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "/Game/ArchVizExplorer/Textures/UI/Images/T_Image_Project_02.T_Image_Project_02",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "/Game/Main.Main:PersistentLevel.TriggerVolume_2",
+  "rowname": "B44"
+ },
+ {
+  "id": "BP_POI_C_86",
+  "label": "BP_POI88",
+  "pos": [
+   832.6866434708244,
+   -161.81825983664658,
+   1564.6065802390779
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   89.761618
+  ],
+  "scale": [
+   6.695,
+   6.8675,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   832.6866434708244,
+   -161.81825983664658,
+   4064.6065802390776
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "B44",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "/Game/ArchVizExplorer/Textures/UI/Images/T_Image_Project_02.T_Image_Project_02",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "/Game/Main.Main:PersistentLevel.TriggerVolume_2",
+  "rowname": "B44"
+ },
+ {
+  "id": "BP_POI_C_87",
+  "label": "BP_POI89",
+  "pos": [
+   1592.0297193191468,
+   -358.62420583663567,
+   1559.0134448009019
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   89.761618
+  ],
+  "scale": [
+   11.73,
+   7.2025,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   1592.0297193191468,
+   -358.62420583663567,
+   4059.013444800901
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "C41",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "/Game/Main.Main:PersistentLevel.TriggerVolume_2",
+  "rowname": "C41"
+ },
+ {
+  "id": "BP_POI_C_88",
+  "label": "BP_POI90",
+  "pos": [
+   1708.4490881853544,
+   -979.4372270000016,
+   1571.6546822719995
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191099999998
+  ],
+  "scale": [
+   11.73,
+   7.2225,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   1708.4490881853544,
+   -979.4372270000016,
+   4071.6546822719993
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "C41",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "/Game/Main.Main:PersistentLevel.TriggerVolume_2",
+  "rowname": "C41"
+ },
+ {
+  "id": "BP_POI_C_9",
+  "label": "BP_POI9",
+  "pos": [
+   924.1822999075923,
+   785.233871172921,
+   2209.376401
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   50.0,
+   50.0,
+   50.0
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   924.1822999075923,
+   785.233871172921,
+   10209.376401
+  ],
+  "type": "POI_Center",
+  "tags": [
+   "Surroundings"
+  ],
+  "info": {
+   "Name": "Corte Molassi",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 0.07036,
+    "G": 0.304987,
+    "B": 0.896269,
+    "A": 1
+   },
+   "Icon": "/Game/ArchVizExplorer/Textures/UI/Icons/T_Icon_Place_01.T_Icon_Place_01",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "None"
+ },
+ {
+  "id": "BP_POI_C_90",
+  "label": "BP_POI91",
+  "pos": [
+   2796.7132527375475,
+   -1197.1037891147646,
+   1580.3076842324022
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191099999998
+  ],
+  "scale": [
+   6.6125,
+   11.532499742228538,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   2796.7132527375475,
+   -1197.1037891147646,
+   4080.3076842324012
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "C42",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "/Game/Main.Main:PersistentLevel.TriggerVolume_2",
+  "rowname": "C42"
+ },
+ {
+  "id": "BP_POI_C_91",
+  "label": "BP_POI92",
+  "pos": [
+   3063.3917498039627,
+   -163.16203714739459,
+   1586.242037881957
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191099999998
+  ],
+  "scale": [
+   12.097499729599804,
+   5.949999867007136,
+   3.17
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   3063.3917498039627,
+   -163.16203714739459,
+   4086.242037881956
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "C43",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "/Game/Main.Main:PersistentLevel.TriggerVolume_2",
+  "rowname": "C43"
+ },
+ {
+  "id": "BP_POI_C_92",
+  "label": "BP_POI93",
+  "pos": [
+   -1253.6329777310232,
+   -358.6242059999998,
+   1846.7614688219232
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   89.761618
+  ],
+  "scale": [
+   11.73,
+   3.7775,
+   1.85
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -1253.6329777310232,
+   -358.6242059999998,
+   4346.761468821924
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "B52",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "B52"
+ },
+ {
+  "id": "BP_POI_C_93",
+  "label": "BP_POI94",
+  "pos": [
+   -1229.4589599656276,
+   -981.4529720000003,
+   1842.5200669954334
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   85.47755600000004
+  ],
+  "scale": [
+   10.905,
+   1.81,
+   1.85
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -1229.4589599656276,
+   -981.4529720000003,
+   4342.520066995434
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "B52",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "B52"
+ },
+ {
+  "id": "BP_POI_C_94",
+  "label": "BP_POI95",
+  "pos": [
+   -731.0712277408919,
+   -996.9516309999998,
+   1836.6167721681986
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191099999998
+  ],
+  "scale": [
+   11.73,
+   5.2625,
+   1.85
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -731.0712277408919,
+   -996.9516309999998,
+   4336.616772168199
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "B53",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "B53"
+ },
+ {
+  "id": "BP_POI_C_95",
+  "label": "BP_POI96",
+  "pos": [
+   43.6337765240073,
+   -979.4372419999997,
+   1844.0197618688042
+  ],
+  "rot": [
+   0.0,
+   -0.0,
+   -88.73191099999998
+  ],
+  "scale": [
+   11.73,
+   7.2225,
+   1.85
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   43.6337765240073,
+   -979.4372419999997,
+   4344.019761868804
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "B54",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "B54"
+ },
+ {
+  "id": "BP_POI_C_96",
+  "label": "BP_POI97",
+  "pos": [
+   -768.9860021166654,
+   -358.6242059999964,
+   1846.7614705736764
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   89.761618
+  ],
+  "scale": [
+   11.73,
+   5.244999882765114,
+   1.85
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -768.9860021166654,
+   -358.6242059999964,
+   4346.761470573676
+  ],
+  "type": "POI_Filter",
+  "tags": [],
+  "info": {
+   "Name": "B51",
+   "Information": "Information",
+   "Footer": "",
+   "Color": {
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 0
+   },
+   "Icon": "",
+   "Image": "",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "/Game/Main.Main:PersistentLevel.TriggerVolume_2",
+  "rowname": "B51"
+ },
+ {
+  "id": "BP_POI_Amenity_Parking2_2",
+  "label": "BP_POI_Amenity_Corte",
+  "pos": [
+   -454.797376,
+   2323.447908,
+   -117.971778
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   0.3787690000000001
+  ],
+  "scale": [
+   5.0,
+   5.0,
+   5.0
+  ],
+  "visible": true,
+  "hidden_game": false,
+  "widget": [
+   -454.797376,
+   2323.447908,
+   382.028222
+  ],
+  "type": "POI",
+  "tags": [
+   "Amenities",
+   "Parti_Comuni"
+  ],
+  "info": {
+   "Name": "Corte",
+   "Information": "",
+   "Footer": "",
+   "Color": {
+    "R": 0.140342,
+    "G": 0.395833,
+    "B": 0.110476,
+    "A": 1
+   },
+   "Icon": "/Game/ArchVizExplorer/Textures/UI/Icons/T_Icon_Parking_01.T_Icon_Parking_01",
+   "Image": "/Game/ArchVizExplorer/Textures/UI/Images/T_Image_Parking_01.T_Image_Parking_01",
+   "Texture_360": "",
+   "Text_MediaButton": "MEDIA GALLERY",
+   "Media": [],
+   "Text_LevelButton": "INTERIOR",
+   "Level": ""
+  },
+  "filt": {
+   "Surface": 100,
+   "Price": 100,
+   "BedroomsCount": 1,
+   "BathroomsCount": 1,
+   "Availability": "Available"
+  },
+  "sv": "",
+  "rowname": "None"
+ }
+]
