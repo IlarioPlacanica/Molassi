@@ -1,0 +1,13 @@
+# Netlify: build from the GitHub repository (private repos work too) or drag the dist folder on app.netlify.com/drop
+[build]
+  command = "npm ci --ignore-scripts && npx vite build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# videos and floor plans never change under the same name until re-rendered: cache them for a day
+[[headers]]
+  for = "/media/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
