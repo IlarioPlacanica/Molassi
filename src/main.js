@@ -54,8 +54,9 @@ let mobile = null;   // mobile UI controller (src/mobile.js), created once the p
 
 const stage = new Stage({
   frame: $('#frame'), videosEl: $('#videos'), canvas: $('#gl'), labelsEl: $('#labels'),
-  cameras, apartments: APTS, project: P, // VITE_VIDEO=mobile: every device gets the light 960x540 videos (e.g. a size-limited preview build)
-  mobile: import.meta.env.VITE_VIDEO === 'mobile' || window.matchMedia('(max-width: 760px)').matches,
+  cameras, apartments: APTS, project: P,
+  mobile: window.matchMedia('(max-width: 760px)').matches,
+  lightVideo: import.meta.env.VITE_VIDEO === 'mobile',   // VITE_VIDEO=mobile: light 960x540 videos everywhere (size-limited preview build)
 });
 
 if (import.meta.env.DEV) window.__stage = stage;   // debugging from the browser console

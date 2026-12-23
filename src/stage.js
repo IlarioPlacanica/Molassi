@@ -26,7 +26,7 @@ function route(T, hub, from, to) {
 }
 
 export class Stage extends EventTarget {
-  constructor({ frame, videosEl, canvas, labelsEl, cameras, apartments, mobile, project }) {
+  constructor({ frame, videosEl, canvas, labelsEl, cameras, apartments, mobile, lightVideo, project }) {
     super();
     this.VIEWS = project.views; this.TRANSITIONS = project.transitions; this.hub = project.hub;
     // geographic north as a horizontal three.js direction [x, z] (build_data: config "north", from the CesiumGeoreference);
@@ -39,7 +39,9 @@ export class Stage extends EventTarget {
     this.hovered = null; this.selected = null; this.visibleSet = null;
     this.labels = [];
     this.videos = {};
-    const suffix = mobile ? '_m' : '';
+    // phones get the same 1920x1080 videos: in portrait the 16:9 frame is cropped and scaled up ~4x, so the 960x540
+    // _m files looked blurry while weighing almost as much; _m only for size-limited builds (lightVideo)
+    const suffix = lightVideo ? '_m' : '';
     this.mobile = mobile;
     const make = (key, src, loop) => {
       const v = document.createElement('video');
